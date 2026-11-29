@@ -71,8 +71,8 @@ Physics underwent a revolution as Heisenberg and Schrödinger formulated quantum
 ## Ideas, culture & everyday life
 ## 思想・文化・日常生活
 
-This was the Jazz Age. Radio broadcasting entered homes, Hollywood became a global dream factory, and the Harlem Renaissance flowered as a landmark of African American art and letters. Art Deco defined design from skyscrapers to cigarette cases; "flappers" symbolized new freedoms for women. Consumer credit, advertising, and celebrity culture matured, forging habits of mass consumption that still shape modern life.
+This was the [Jazz Age](/articles/jazz/). Radio broadcasting entered homes, Hollywood became a global dream factory, and the Harlem Renaissance flowered as a landmark of African American art and letters. Art Deco defined design from skyscrapers to cigarette cases; "flappers" symbolized new freedoms for women. Consumer credit, advertising, and celebrity culture matured, forging habits of mass consumption that still shape modern life.
 
 <!-- -->
 
-これはジャズ・エイジでした。ラジオ放送が家庭に入り、ハリウッドは世界の夢の工場となり、ハーレム・ルネサンスがアフリカ系アメリカ人の芸術と文学の画期として花開きます。アール・デコは摩天楼から煙草入れに至るまでのデザインを規定し、「フラッパー」は女性の新たな自由を象徴しました。消費者信用、広告、そして有名人の文化が成熟し、今なお現代の生活を形づくる大量消費の習慣を作り上げました。
+これは[ジャズ](/articles/jazz/)・エイジでした。ラジオ放送が家庭に入り、ハリウッドは世界の夢の工場となり、ハーレム・ルネサンスがアフリカ系アメリカ人の芸術と文学の画期として花開きます。アール・デコは摩天楼から煙草入れに至るまでのデザインを規定し、「フラッパー」は女性の新たな自由を象徴しました。消費者信用、広告、そして有名人の文化が成熟し、今なお現代の生活を形づくる大量消費の習慣を作り上げました。

@@ -3,7 +3,6 @@ title: "Music in the 2020s: Pandemic, Platforms, and AI  2020年代の音楽・�
 created: 2026-11-29
 updated: 2026-11-29
 topics: ["music", "2020s", "streaming", "tiktok", "ai-music", "k-pop", "afrobeats", "latin-pop"]
-draft: true
 ---
 
 The 2020s are still under way, so this essay covers only the years from 2020 to late 2026, and its picture may change. The decade opened with the COVID-19 pandemic, which closed concert halls and clubs and pushed musicians toward livestreams and virtual shows inside video games. Streaming became the settled centre of the business, providing close to 70 percent of global recorded-music revenue, while TikTok's short clips became a main route to a hit and vinyl records outsold CDs in the US. Music from outside the English-speaking world reached the very top: BTS's "Dynamite" (2020) topped the US chart, YOASOBI's "Idol" (2023) became the first Japanese-language song to top Billboard's global chart outside the US, and Bad Bunny's Spanish-language *Debí Tirar Más Fotos* won the Grammy for Album of the Year in 2026. The largest new question is artificial intelligence: software that can generate whole songs led to lawsuits from the major labels, and then, in 2025, to the first licensing settlements.

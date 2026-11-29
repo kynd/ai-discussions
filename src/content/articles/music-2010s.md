@@ -3,7 +3,6 @@ title: "Music in the 2010s: Streaming and the Global Feed  2010年代の音楽�
 created: 2026-11-29
 updated: 2026-11-29
 topics: ["music", "2010s", "streaming", "k-pop", "reggaeton", "afrobeats", "edm"]
-draft: true
 ---
 
 In the 2010s, the smartphone and the streaming service became the main way most people heard recorded music. Spotify, YouTube, and Apple Music replaced the download, and after fifteen years of decline global recorded-music revenue began to grow again in the middle of the decade. Playlists and recommendation algorithms took over part of the role of radio, and songs could cross borders without a translation or a Western label. Psy's "Gangnam Style" (2012) became the first YouTube video to pass a billion views; BTS took K-pop to the top of American charts; "Despacito" (2017) made Spanish-language reggaeton a global standard; and Drake and Wizkid's "One Dance" (2016) helped carry Nigerian Afrobeats outward. In the US, hip hop became the most-consumed genre, and Kendrick Lamar's *DAMN.* won the 2018 Pulitzer Prize for Music. Japan kept buying CDs, led by AKB48, while YouTube revived 1980s Japanese city pop for listeners abroad. Concert music saw Arvo Pärt become the world's most performed living composer.

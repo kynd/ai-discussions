@@ -3,7 +3,6 @@ title: "A Century of Sound: Music from 1900 to Today  音の一世紀・1900年�
 created: 2026-11-29
 updated: 2026-11-29
 topics: ["music", "music-history", "20th-century", "recording", "popular-music"]
-draft: true
 ---
 
 Music changed more between 1900 and today than in any earlier century, and mostly for reasons outside music. Recording turned sound into an object that could be bought, carried, and copied. Radio, film, and later television and the internet spread it far beyond the place where it was played. Mass migration brought musicians and styles together in new cities. In concert music, composers such as Arnold Schoenberg and Igor Stravinsky broke with the tonal system that had organised European music for two centuries, and the avant-garde that followed kept questioning what counts as music at all. At the same time, African American musics, from blues and jazz to rock and roll, soul, and hip-hop, became the basis of popular music around the world. Musicians from Cairo to Rio de Janeiro to Lagos built their own modern styles, and Japan absorbed Western music while keeping and reworking its own traditions. By the 2020s, streaming had made almost all recorded music available at once.

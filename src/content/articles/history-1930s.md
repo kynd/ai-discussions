@@ -71,8 +71,8 @@ The decade ended with a discovery of world-altering significance: nuclear fissio
 ## Ideas, culture & everyday life
 ## 思想・文化・日常生活
 
-Even amid hardship, popular culture flourished as escape: Hollywood's golden age, swing music, and radio serials offered relief to struggling audiences. Governments harnessed film, radio, and monumental art for propaganda — nowhere more chillingly than in Nazi Germany and the USSR. Documentary photography and socially conscious literature captured the era's suffering, while the specter of totalitarianism prompted deep reflection on freedom and the individual.
+Even amid hardship, popular culture flourished as escape: Hollywood's golden age, swing [music](/articles/music-1930s/), and radio serials offered relief to struggling audiences. Governments harnessed film, radio, and monumental art for propaganda — nowhere more chillingly than in Nazi Germany and the USSR. Documentary photography and socially conscious literature captured the era's suffering, while the specter of totalitarianism prompted deep reflection on freedom and the individual.
 
 <!-- -->
 
-困窮のさなかにあってさえ、大衆文化は逃避として花開きました。ハリウッドの黄金時代、スウィング音楽、そしてラジオの連続番組は、苦しむ人々に慰めを与えます。政府は映画、ラジオ、記念碑的な芸術をプロパガンダに動員しました—ナチス・ドイツとソ連ほど戦慄させるものはどこにもありません。ドキュメンタリー写真と社会意識の高い文学が時代の苦しみをとらえる一方で、全体主義の亡霊が、自由と個人についての深い省察を促しました。
+困窮のさなかにあってさえ、大衆文化は逃避として花開きました。ハリウッドの黄金時代、スウィング[音楽](/articles/music-1930s/)、そしてラジオの連続番組は、苦しむ人々に慰めを与えます。政府は映画、ラジオ、記念碑的な芸術をプロパガンダに動員しました—ナチス・ドイツとソ連ほど戦慄させるものはどこにもありません。ドキュメンタリー写真と社会意識の高い文学が時代の苦しみをとらえる一方で、全体主義の亡霊が、自由と個人についての深い省察を促しました。

@@ -3,7 +3,6 @@ title: "The Beatles  ビートルズ"
 created: 2026-11-29
 updated: 2026-11-29
 topics: ["music", "1960s", "popular-music", "recording"]
-draft: true
 ---
 
 The Beatles were a rock group from Liverpool: John Lennon, Paul McCartney, George Harrison, and Ringo Starr. They learned their trade in Liverpool clubs and in Hamburg, where they played long nightly sets from 1960 to 1962. Signed by the producer George Martin to EMI's Parlophone label in 1962, they became a national sensation in Britain in 1963 and an international one after their American television appearance in February 1964. In 1966 they played five concerts at Tokyo's Budokan amid nationalist protests and heavy security, and then stopped touring. Working in EMI's Abbey Road studios, they made *Revolver* (1966) and *Sgt. Pepper's Lonely Hearts Club Band* (1967), which used tape effects, orchestras, and Indian instruments, the last through Harrison's study with Ravi Shankar. Business disputes and diverging ambitions led to their breakup in 1970. Their songs remain among the most recorded and studied in popular music.

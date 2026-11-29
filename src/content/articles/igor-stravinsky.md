@@ -3,7 +3,6 @@ title: "Igor Stravinsky  イーゴリ・ストラヴィンスキー"
 created: 2026-11-29
 updated: 2026-11-29
 topics: ["music", "modernism", "ballet", "neoclassicism", "serialism"]
-draft: true
 ---
 
 Igor Stravinsky (1882–1971) was a Russian-born composer whose music changed direction several times and influenced almost every later style of concert music. He became famous in Paris with three ballets for Sergei Diaghilev's Ballets Russes: *The Firebird* (1910), *Petrushka* (1911), and *The Rite of Spring* (1913), whose premiere caused one of the best-known uproars in music history. Its irregular, driving rhythms and harsh chords made rhythm, not melody, the centre of a modern score. After the First World War he turned to "neoclassicism", reworking older European forms in works such as *Pulcinella* (1920), *Oedipus Rex* (1927), *Symphony of Psalms* (1930), and the opera *The Rake's Progress* (1951). In his seventies, to general surprise, he took up the twelve-tone method he had long been thought to oppose. He lived in exile from Russia from 1914, became a French and then an American citizen, and spent his last three decades mostly in Los Angeles.

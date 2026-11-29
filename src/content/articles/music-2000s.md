@@ -3,7 +3,6 @@ title: "Music in the 2000s: Downloads, the iPod, and the Open Web  2000年代の
 created: 2026-11-29
 updated: 2026-11-29
 topics: ["music", "2000s", "digital-music", "hip-hop", "vocaloid", "k-pop", "reggaeton"]
-draft: true
 ---
 
 In the 2000s, the internet took music away from the disc. File sharing after Napster cut record sales year after year, and Apple's iPod (2001) and iTunes Music Store (2003) turned the single song, sold for 99 cents, into the main legal unit of digital music. MySpace (2003) and YouTube (2005) let musicians reach listeners without a label, and Spotify launched in 2008. On the charts, hip hop and R&B led American pop through Eminem, OutKast, Beyoncé, and Kanye West, while a "garage rock" revival and indie bands renewed guitar music. Reggaeton from Puerto Rico, K-pop's first wave abroad, and the early sounds of Nigerian pop spread through the same networks. In Japan, where CDs held on longer, the decade produced the virtual singer Hatsune Miku (2007) and the idol group AKB48 (2005). Concert music saw major new operas by Kaija Saariaho, Thomas Adès, and John Adams.

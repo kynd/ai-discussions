@@ -71,8 +71,8 @@ The war was a forcing house for science. The Manhattan Project produced nuclear 
 ## Ideas, culture & everyday life
 ## 思想・文化・日常生活
 
-The war's horrors — total war, genocide, the atomic bomb — provoked profound reckonings. Existentialist philosophy (Sartre, Camus) confronted a world that seemed absurd and without given meaning. In music, bebop pushed jazz toward complexity and artistry. The Universal Declaration of Human Rights (1948) expressed a determination to ground the postwar order in shared moral principles, even as the Cold War's anxieties began to take hold.
+The war's horrors — total war, genocide, the atomic bomb — provoked profound reckonings. Existentialist philosophy (Sartre, Camus) confronted a world that seemed absurd and without given meaning. In [music](/articles/music-1940s/), bebop pushed jazz toward complexity and artistry. The Universal Declaration of Human Rights (1948) expressed a determination to ground the postwar order in shared moral principles, even as the Cold War's anxieties began to take hold.
 
 <!-- -->
 
-戦争の惨禍—総力戦、ジェノサイド、原子爆弾—は、深い反省を呼び起こしました。実存主義の哲学（サルトル、カミュ）は、不条理であらかじめ与えられた意味をもたないと見える世界に立ち向かいます。音楽では、ビバップがジャズを複雑さと芸術性へと押し進めました。世界人権宣言（1948年）は、冷戦の不安が根を下ろし始めるなかにあってなお、戦後秩序を共有された道徳的原理の上に据えようとする決意を表現しました。
+戦争の惨禍—総力戦、ジェノサイド、原子爆弾—は、深い反省を呼び起こしました。実存主義の哲学（サルトル、カミュ）は、不条理であらかじめ与えられた意味をもたないと見える世界に立ち向かいます。[音楽](/articles/music-1940s/)では、ビバップがジャズを複雑さと芸術性へと押し進めました。世界人権宣言（1948年）は、冷戦の不安が根を下ろし始めるなかにあってなお、戦後秩序を共有された道徳的原理の上に据えようとする決意を表現しました。

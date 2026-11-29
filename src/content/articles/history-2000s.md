@@ -71,8 +71,8 @@ The Human Genome Project was completed in 2003. The decade's defining technologi
 ## Ideas, culture & everyday life
 ## 思想・文化・日常生活
 
-Social media and user-generated content began dissolving the old boundary between audience and creator. Digital downloads (the iPod and iTunes) upended the music industry, and streaming began its rise. Reality television and a globalized, internet-accelerated pop culture flourished. A growing awareness of climate change, spurred by works like *An Inconvenient Truth* (2006), moved the environment toward the center of public concern.
+Social media and user-generated content began dissolving the old boundary between audience and creator. Digital downloads (the iPod and iTunes) upended the [music](/articles/music-2000s/) industry, and streaming began its rise. Reality television and a globalized, internet-accelerated pop culture flourished. A growing awareness of climate change, spurred by works like *An Inconvenient Truth* (2006), moved the environment toward the center of public concern.
 
 <!-- -->
 
-ソーシャルメディアとユーザー生成コンテンツは、観客と創り手のあいだの古い境界を溶かし始めました。デジタルダウンロード（iPodとiTunes）は音楽産業を覆し、ストリーミングが台頭を始めます。リアリティ番組と、グローバル化してインターネットに加速された大衆文化が花開きました。『不都合な真実』（2006年）のような作品に刺激された気候変動への意識の高まりが、環境を公共の関心の中心へと動かしました。
+ソーシャルメディアとユーザー生成コンテンツは、観客と創り手のあいだの古い境界を溶かし始めました。デジタルダウンロード（iPodとiTunes）は[音楽産業](/articles/music-2000s/)を覆し、ストリーミングが台頭を始めます。リアリティ番組と、グローバル化してインターネットに加速された大衆文化が花開きました。『不都合な真実』（2006年）のような作品に刺激された気候変動への意識の高まりが、環境を公共の関心の中心へと動かしました。

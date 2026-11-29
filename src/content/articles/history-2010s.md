@@ -71,8 +71,8 @@ Smartphones became universal, and artificial intelligence surged as machine-lear
 ## Ideas, culture & everyday life
 ## 思想・文化・日常生活
 
-Streaming services transformed how people watched television and listened to music, while social media created influencer culture, viral memes, and new forms of identity and activism. Global cultural flows intensified — Korean pop music and film reached worldwide audiences. Debates over identity, privacy, misinformation, and the psychological effects of constant connectivity became central to how people understood their rapidly changing world.
+Streaming services transformed how people watched television and listened to [music](/articles/music-2010s/), while social media created influencer culture, viral memes, and new forms of identity and activism. Global cultural flows intensified — Korean pop music and film reached worldwide audiences. Debates over identity, privacy, misinformation, and the psychological effects of constant connectivity became central to how people understood their rapidly changing world.
 
 <!-- -->
 
-ストリーミング・サービスは、人々がいかにテレビを観て音楽を聴くかを変容させ、その一方でソーシャルメディアはインフルエンサー文化、バイラルなミーム、そしてアイデンティティとアクティビズムの新たな形を生み出しました。グローバルな文化の流れが強まります—韓国のポップ音楽と映画が世界中の観客に届きました。アイデンティティ、プライバシー、誤情報、そして絶え間ない接続の心理的な影響をめぐる議論が、人々が急速に変わりゆく世界をいかに理解するかの中心となりました。
+ストリーミング・サービスは、人々がいかにテレビを観て[音楽](/articles/music-2010s/)を聴くかを変容させ、その一方でソーシャルメディアはインフルエンサー文化、バイラルなミーム、そしてアイデンティティとアクティビズムの新たな形を生み出しました。グローバルな文化の流れが強まります—韓国のポップ音楽と映画が世界中の観客に届きました。アイデンティティ、プライバシー、誤情報、そして絶え間ない接続の心理的な影響をめぐる議論が、人々が急速に変わりゆく世界をいかに理解するかの中心となりました。

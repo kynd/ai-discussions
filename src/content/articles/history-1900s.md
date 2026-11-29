@@ -71,8 +71,8 @@ This was an extraordinary decade for ideas. Max Planck introduced the quantum in
 ## Ideas, culture & everyday life
 ## 思想・文化・日常生活
 
-Art Nouveau's flowing organic forms expressed the era's optimism, while early cinema turned moving pictures into mass entertainment. Ragtime music, department stores, and mass-circulation newspapers signaled the birth of modern consumer and popular culture. Beneath the confidence, thinkers and artists began probing the anxieties — about the unconscious, about speed, about modern life itself — that the coming decades would amplify.
+Art Nouveau's flowing organic forms expressed the era's optimism, while early cinema turned moving pictures into mass entertainment. Ragtime [music](/articles/music-1900s/), department stores, and mass-circulation newspapers signaled the birth of modern consumer and popular culture. Beneath the confidence, thinkers and artists began probing the anxieties — about the unconscious, about speed, about modern life itself — that the coming decades would amplify.
 
 <!-- -->
 
-アール・ヌーヴォーの流れるような有機的な形態は時代の楽観を表現し、初期の映画は動く映像を大衆の娯楽へと変えました。ラグタイム音楽、百貨店、大量発行の新聞は、近代の消費文化と大衆文化の誕生を告げます。その自信の底で、思想家や芸術家たちは、来るべき数十年が増幅することになる不安—無意識について、速度について、近代の生そのものについて—を探り始めていました。
+アール・ヌーヴォーの流れるような有機的な形態は時代の楽観を表現し、初期の映画は動く映像を大衆の娯楽へと変えました。ラグタイム[音楽](/articles/music-1900s/)、百貨店、大量発行の新聞は、近代の消費文化と大衆文化の誕生を告げます。その自信の底で、思想家や芸術家たちは、来るべき数十年が増幅することになる不安—無意識について、速度について、近代の生そのものについて—を探り始めていました。

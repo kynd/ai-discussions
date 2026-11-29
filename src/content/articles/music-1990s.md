@@ -3,7 +3,6 @@ title: "Music in the 1990s: Grunge, Rave, and the CD Boom  1990年代の音楽�
 created: 2026-11-29
 updated: 2026-11-29
 topics: ["music", "1990s", "grunge", "britpop", "hip-hop", "electronic-music", "j-pop"]
-draft: true
 ---
 
 The 1990s were the high-water mark of the compact disc. Record companies earned more than ever, and that money paid for a wide spread of styles. Grunge from Seattle and Britpop from London put guitar bands back at the centre; hip hop became the most influential sound in American pop; and rave culture spread electronic dance music across Europe and beyond. Concert music found a mass audience for slow, spiritual works such as Henryk Górecki's Third Symphony. In Japan, the J-pop boom produced a run of million-selling CDs, from Komuro Tetsuya's productions to Utada Hikaru's *First Love* (1999). South Korea's modern pop industry began with Seo Taiji and Boys in 1992. At the decade's end, the MP3 format and the file-sharing service Napster (1999) showed that music could travel free of the disc, and the industry's long decline began.

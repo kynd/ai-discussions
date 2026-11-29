@@ -3,7 +3,6 @@ title: "Music in the 1970s: Funk, Punk, Disco, and the Pulse  1970年代の音�
 created: 2026-11-29
 updated: 2026-11-29
 topics: ["music", "1970s", "funk", "reggae", "punk", "disco", "hip-hop", "minimalism", "japanese-popular-music"]
-draft: true
 ---
 
 In the 1970s the single great audience of the 1960s broke into many. Album rock filled stadiums, while singer-songwriters, funk, reggae, punk, disco and, at the end of the decade, early hip hop each built their own scenes, often in cheap, half-empty city neighbourhoods. In concert music, minimalism matured into large works such as Philip Glass's *Einstein on the Beach* and Steve Reich's *Music for 18 Musicians* (both 1976), and in Paris the spectral composers built music from the physics of sound. Fela Kuti's Afrobeat and Bob Marley's reggae became the best-known music from Africa and the Caribbean. In Japan, Happy End made rock in Japanese, "new music" displaced older pop, and Yellow Magic Orchestra arrived in 1978. The decade closed with the Sony Walkman.

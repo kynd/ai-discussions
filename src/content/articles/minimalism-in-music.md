@@ -3,7 +3,6 @@ title: "Minimalism in Music  ミニマル・ミュージック"
 created: 2026-11-29
 updated: 2026-11-29
 topics: ["music", "minimalism", "1960s", "repetition", "japan"]
-draft: true
 ---
 
 Minimalism in music is a style that emerged in the United States in the early 1960s, built from sustained drones or short patterns repeated and slowly changed over long spans of time. It began with La Monte Young's long-held tones in the *Trio for Strings* (1958), took a pulsing, repetitive form in Terry Riley's *In C* (1964), and was developed by Steve Reich, whose tape piece *It's Gonna Rain* (1965) discovered "phasing", and by Philip Glass, whose opera *Einstein on the Beach* (1976) brought the style to large audiences. It was a reaction against the complexity of postwar serialism and grew in the same downtown New York world as Minimalist sculpture. From the 1970s it spread into very different forms: the slow, religious "holy minimalism" of Arvo Pärt and Henryk Górecki, Japanese environmental music (*kankyō ongaku*) by composers such as Yoshimura Hiroshi, and the loops of ambient, techno, and pop. Few of the composers liked the label, and critics still argue about what it covers.

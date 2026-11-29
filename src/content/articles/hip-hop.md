@@ -3,7 +3,6 @@ title: "Hip Hop  ヒップホップ"
 created: 2026-11-29
 updated: 2026-11-29
 topics: ["music", "hip-hop", "african-american-culture", "sampling", "japan"]
-draft: true
 ---
 
 Hip hop began at block parties in the Bronx in the 1970s and became, within fifty years, the most listened-to popular music in the United States and a global culture. The usual starting point is a back-to-school party on 11 August 1973 at 1520 Sedgwick Avenue, where the Jamaican-born DJ Kool Herc played the instrumental "breaks" of funk records for dancers. Around the DJ grew the "four elements": DJing, MCing (rapping), breakdancing, and graffiti. The Sugarhill Gang's "Rapper's Delight" (1979) was the first rap hit; Grandmaster Flash and the Furious Five's "The Message" (1982) brought social reporting; Run-DMC and Public Enemy took the music to arenas and politics in the 1980s. Sampling, the reuse of fragments of old records, defined its sound until a 1991 court case over a Biz Markie track forced producers to clear every sample. In the 1990s rivalry between the East and West Coasts ended in the killings of Tupac Shakur and the Notorious B.I.G. Since then hip hop has taken root from Paris to Tokyo, and in 2018 Kendrick Lamar's *DAMN.* became the first album outside classical music and jazz to win the Pulitzer Prize for Music.

@@ -71,8 +71,8 @@ The personal computer revolution accelerated with the IBM PC (1981) and Apple's 
 ## Ideas, culture & everyday life
 ## 思想・文化・日常生活
 
-MTV, launched in 1981, fused music with television and made the music video a defining art form; superstars like Michael Jackson and Madonna dominated a globalizing pop culture. Home video games, led by Nintendo, created a new entertainment industry. A culture of aspiration and consumption — the "yuppie," designer brands, and conspicuous wealth — reflected the market-driven spirit of the age.
+MTV, launched in 1981, fused [music](/articles/music-1980s/) with television and made the music video a defining art form; superstars like Michael Jackson and Madonna dominated a globalizing pop culture. Home video games, led by Nintendo, created a new entertainment industry. A culture of aspiration and consumption — the "yuppie," designer brands, and conspicuous wealth — reflected the market-driven spirit of the age.
 
 <!-- -->
 
-1981年に開始されたMTVは音楽とテレビを融合させ、ミュージックビデオを時代を象徴する芸術形式にしました。マイケル・ジャクソンやマドンナのようなスーパースターが、グローバル化する大衆文化を支配します。任天堂に牽引された家庭用ゲームは、新たな娯楽産業を生み出しました。上昇志向と消費の文化—「ヤッピー」、デザイナーブランド、そして誇示的な富—が、この時代の市場主導の精神を映し出しました。
+1981年に開始されたMTVは[音楽](/articles/music-1980s/)とテレビを融合させ、ミュージックビデオを時代を象徴する芸術形式にしました。マイケル・ジャクソンやマドンナのようなスーパースターが、グローバル化する大衆文化を支配します。任天堂に牽引された家庭用ゲームは、新たな娯楽産業を生み出しました。上昇志向と消費の文化—「ヤッピー」、デザイナーブランド、そして誇示的な富—が、この時代の市場主導の精神を映し出しました。

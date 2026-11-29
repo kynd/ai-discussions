@@ -3,7 +3,6 @@ title: "Jazz  ジャズ"
 created: 2026-11-29
 updated: 2026-11-29
 topics: ["music", "jazz", "african-american-culture", "improvisation", "japan"]
-draft: true
 ---
 
 Jazz is an African American music that took shape in New Orleans in the 1910s and spread around the world within a generation. It joined the blues, ragtime, brass-band marches, church music, and Caribbean rhythm, and it made improvisation and a flexible, "swinging" rhythm central. Its history is often told as a chain of styles: New Orleans jazz and the first records (1917), Louis Armstrong and Duke Ellington in the 1920s, the swing big bands of the 1930s, bebop in the 1940s, cool and modal jazz in the 1950s (Miles Davis's *Kind of Blue*, 1959), free jazz in the 1960s, and fusion with rock around 1970. That chain leaves a lot out. Jazz grew local scenes in Paris, Johannesburg, Havana, Addis Ababa, and Tokyo, where listening cafés called *jazz kissa* became a culture of their own. It has also been argued over from the start: who invented it, who profits from it, and whether it belongs to Black America or to anyone who plays it.

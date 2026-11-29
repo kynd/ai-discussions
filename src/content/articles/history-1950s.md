@@ -71,8 +71,8 @@ In 1953 Watson and Crick described the double-helix structure of DNA, founding m
 ## Ideas, culture & everyday life
 ## 思想・文化・日常生活
 
-Rock and roll, embodied by Elvis Presley, gave rise to a distinct teenage culture with its own music, fashion, and rebellion. Television spread rapidly into homes, becoming the dominant mass medium and engine of consumer advertising. Suburban living, the automobile, and household appliances reshaped daily life, while the Beat writers voiced a countercultural unease beneath the decade's conformist prosperity.
+Rock and roll, embodied by Elvis Presley, gave rise to a distinct teenage culture with its own [music](/articles/music-1950s/), fashion, and rebellion. Television spread rapidly into homes, becoming the dominant mass medium and engine of consumer advertising. Suburban living, the automobile, and household appliances reshaped daily life, while the Beat writers voiced a countercultural unease beneath the decade's conformist prosperity.
 
 <!-- -->
 
-エルヴィス・プレスリーに体現されたロックンロールは、独自の音楽、ファッション、反抗をもつ明確なティーンエイジャーの文化を生み出しました。テレビは急速に家庭へと広がり、支配的な大衆媒体、そして消費者広告のエンジンとなります。郊外での暮らし、自動車、家庭電化製品が日常生活を作り変える一方で、ビートの作家たちは、この十年の同調主義的な繁栄の底にある反文化的な不安を代弁しました。
+エルヴィス・プレスリーに体現されたロックンロールは、独自の[音楽](/articles/music-1950s/)、ファッション、反抗をもつ明確なティーンエイジャーの文化を生み出しました。テレビは急速に家庭へと広がり、支配的な大衆媒体、そして消費者広告のエンジンとなります。郊外での暮らし、自動車、家庭電化製品が日常生活を作り変える一方で、ビートの作家たちは、この十年の同調主義的な繁栄の底にある反文化的な不安を代弁しました。

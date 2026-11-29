@@ -6,6 +6,16 @@ intro: A high-level log of substantial changes to the collection's content, and 
 introJa: 内容に対する大きな変更と、そのきっかけとなった問いの記録です。新しいものから順に並べます。誤字や言い回しといった小さな修正は、ここには載せません。
 ---
 
+## 2026-11-29 — Music from 1900 to today
+
+Prompted by a request for a history of music from the twentieth century to today, built like the art essays — one essay per decade plus key figures, movements and concepts — and cross-referenced with the rest of the site. Added 22 essays: an overview ("A Century of Sound"), thirteen decade essays from the 1900s to the 2020s, and essays on Igor Stravinsky, twelve-tone music and serialism, jazz, hip hop, minimalism in music, recording and the studio, Japanese popular music and the Beatles. Each decade essay covers the decade's driving forces, its canonical story in popular and concert music, Japan, scenes beyond Europe, the US and Japan, technology and the industry, and connections to the matching art and history decades. The art and history decade essays, the two 1900–2020 overviews and "Music and Abstraction" now link to the new pages. This is the first of five planned series; economy, science, literature and philosophy follow.
+
+<!-- -->
+
+二十世紀から今日までの音楽の歴史を、美術のエッセイと同じ構成—十年ごとのエッセイと、主要な人物・運動・概念のエッセイ—でまとめ、サイトのほかのページとも相互に参照してほしい、という依頼を受けて、22本のエッセイを加えました。概説（「音の一世紀」）、1900年代から2020年代までの十年ごとのエッセイ13本、そしてイーゴリ・ストラヴィンスキー、十二音技法とセリー主義、ジャズ、ヒップホップ、音楽のミニマリズム、録音とスタジオ、日本のポピュラー音楽、ビートルズについてのエッセイです。十年ごとのエッセイは、その時代の推進力、ポピュラー音楽とコンサート音楽の定番の物語、日本、ヨーロッパ・アメリカ・日本以外の動き、技術と産業、そして同じ時代の美術と歴史とのつながりを扱います。美術と歴史の十年ごとのエッセイ、1900〜2020年の二つの概説、「音楽と抽象」からも新しいページにリンクしました。これは予定している五つのシリーズの一つ目で、経済、科学、文学、哲学が続きます。
+
+---
+
 ## 2026-11-22 — Distance
 
 Prompted by a request to research what "distance" can mean in mathematics and science, beyond Euclidean distance, including the mathematical definition, non-intuitive examples such as distances between sets, distance in general relativity, and distance in AI embeddings. Added three essays. "What Is a Distance?" covers the metric axioms (Fréchet, Hausdorff), taxicab and other norms, graph, Hamming and edit distances, the p-adic ultrametric, the Hausdorff and Gromov–Hausdorff distances, distances between probability distributions, and relaxations such as quasimetrics and divergences. "Distance in Physics" covers Riemann's line element, Minkowski's spacetime interval, proper time, distance near black holes in general relativity, and the several distances of cosmology. "Distance in AI" covers the distributional hypothesis, word2vec and vector analogies and their limits, cosine similarity, the curse of dimensionality, sentence embeddings and how this site's search uses them, distances between distributions in training and evaluation, and whether closeness captures meaning.

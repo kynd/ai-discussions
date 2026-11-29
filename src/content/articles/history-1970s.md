@@ -71,8 +71,8 @@ The microprocessor arrived in 1971, and by 1976 the first personal computers (in
 ## Ideas, culture & everyday life
 ## 思想・文化・日常生活
 
-The environmental movement went mainstream, launched by the first Earth Day in 1970. Music fragmented into disco, punk, and the birth of hip-hop in the Bronx. Second-wave feminism achieved major legal gains. A sense of limits — economic, ecological, and political — replaced the boundless optimism of the 1960s, feeding both introspection and a new emphasis on the self.
+The environmental movement went mainstream, launched by the first Earth Day in 1970. [Music](/articles/music-1970s/) fragmented into disco, punk, and the birth of [hip-hop](/articles/hip-hop/) in the Bronx. Second-wave feminism achieved major legal gains. A sense of limits — economic, ecological, and political — replaced the boundless optimism of the 1960s, feeding both introspection and a new emphasis on the self.
 
 <!-- -->
 
-環境運動は、1970年の最初のアースデイに始まり、主流となりました。音楽はディスコ、パンク、そしてブロンクスにおけるヒップホップの誕生へと分岐します。第二波フェミニズムは大きな法的成果を勝ち取りました。限界の感覚—経済的、生態的、政治的な—が1960年代の限りない楽観に取って代わり、内省と、自己への新たな重点の双方を育みました。
+環境運動は、1970年の最初のアースデイに始まり、主流となりました。[音楽](/articles/music-1970s/)はディスコ、パンク、そしてブロンクスにおける[ヒップホップ](/articles/hip-hop/)の誕生へと分岐します。第二波フェミニズムは大きな法的成果を勝ち取りました。限界の感覚—経済的、生態的、政治的な—が1960年代の限りない楽観に取って代わり、内省と、自己への新たな重点の双方を育みました。

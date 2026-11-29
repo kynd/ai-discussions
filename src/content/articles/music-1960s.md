@@ -3,7 +3,6 @@ title: "Music in the 1960s: Beat, Soul, and the Album  1960年代の音楽・ビ
 created: 2026-11-29
 updated: 2026-11-29
 topics: ["music", "1960s", "rock", "soul", "minimalism", "bossa-nova", "japanese-popular-music"]
-draft: true
 ---
 
 In the 1960s popular music became the main voice of a huge, affluent generation of young people. The Beatles and the British beat groups, Motown and Southern soul, the folk revival around Bob Dylan, and late-decade psychedelia turned the single and then the long-playing album into a statement. Art music split further: Krzysztof Penderecki and György Ligeti built pieces from dense masses of sound, while Terry Riley and Steve Reich began the steady pulses of minimalism. Bossa nova and then Tropicália made Brazil a source of new pop, and Japan answered the Beatles with the Group Sounds boom and a student folk movement. Behind all of it stood the multitrack studio and the first commercial synthesizers.

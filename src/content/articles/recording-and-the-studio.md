@@ -3,7 +3,6 @@ title: "Recording and the Studio  録音とスタジオ"
 created: 2026-11-29
 updated: 2026-11-29
 topics: ["music", "technology", "recording", "media"]
-draft: true
 ---
 
 Recording turned music from an event into an object. Thomas Edison's phonograph (1877) and Emile Berliner's gramophone (patented 1887) let a performance be stored, copied, and sold. Electrical recording with microphones (1925), radio, and magnetic tape followed, and from the 1950s multitrack tape let musicians build a recording layer by layer rather than capture a single performance. Les Paul, Phil Spector, the Beatles with George Martin, and later Brian Eno treated the studio as an instrument in its own right. Sampling, cheap home recording, the MP3, and streaming then moved production and distribution onto personal computers and phones. Japanese firms took a large part in this story, from Victor and Columbia's Japanese branches to Sony's Walkman and the instruments of Roland, Yamaha, and Korg. Writers from Walter Benjamin to Glenn Gould argued about what recording did to music; their claims are suggestive rather than settled.

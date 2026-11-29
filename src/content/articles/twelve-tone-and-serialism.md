@@ -3,7 +3,6 @@ title: "Twelve-Tone Music and Serialism  十二音音楽とセリー音楽"
 created: 2026-11-29
 updated: 2026-11-29
 topics: ["music", "modernism", "serialism", "avant-garde", "music-theory"]
-draft: true
 ---
 
 Twelve-tone music is a way of composing in which all twelve notes of the chromatic scale are arranged in a fixed order, called a row or series, and the piece is built from that row and its transformations. Arnold Schoenberg developed the method in Vienna around 1921–23, after a decade of writing "atonal" music without a home key, to give such music a new kind of order. His pupils Alban Berg and Anton Webern used it in very different ways. After the Second World War, younger composers at the Darmstadt summer courses, above all Pierre Boulez and Karlheinz Stockhausen, and in the United States Milton Babbitt, extended the serial principle from pitch to rhythm, dynamics, and timbre, a practice called total or integral serialism. For about two decades serialism dominated the avant-garde, including in Japan. Critics, listeners, and many composers objected that its order could not be heard, and from the 1960s other paths, from chance and texture music to minimalism, took its place. Its techniques remain part of the composer's toolkit.

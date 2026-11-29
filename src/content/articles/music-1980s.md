@@ -3,7 +3,6 @@ title: "Music in the 1980s: Video, Digital Sound, and World Music  1980年代の
 created: 2026-11-29
 updated: 2026-11-29
 topics: ["music", "1980s", "mtv", "synth-pop", "hip-hop", "house", "world-music", "japanese-popular-music"]
-draft: true
 ---
 
 In the 1980s music became something to watch and something made with machines. MTV, launched in 1981, turned the music video into the main way to sell pop, and Michael Jackson, Madonna and Prince became global stars on screen. Cheap synthesizers, drum machines, samplers and the MIDI standard (1983) let small groups and bedroom producers make records, feeding synth-pop, hip hop, Chicago house and Detroit techno. The compact disc (1982) and the Walkman changed how people bought and heard music. Concert music grew more eclectic, from the operas of Philip Glass and John Adams to Arvo Pärt's sacred minimalism. Record labels in London coined "world music" in 1987 as a shelf label for music from Africa, Asia and Latin America. Japan, at the peak of its economic boom, had idol pop, city pop and the global reach of Sakamoto Ryūichi.

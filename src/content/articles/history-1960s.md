@@ -71,8 +71,8 @@ The space race culminated in the 1969 Moon landing, a triumph of Cold War compet
 ## Ideas, culture & everyday life
 ## 思想・文化・日常生活
 
-The counterculture — psychedelic music, communal living, and calls to "turn on, tune in, drop out" — challenged mainstream values. The Beatles led a musical and cultural revolution, and the Woodstock festival (1969) became its emblem. Second-wave feminism reframed gender roles, while civil rights recast citizenship. Television, pop art, and a booming youth market made culture faster, more visual, and more commercial than ever before.
+The counterculture — psychedelic [music](/articles/music-1960s/), communal living, and calls to "turn on, tune in, drop out" — challenged mainstream values. [The Beatles](/articles/the-beatles/) led a musical and cultural revolution, and the Woodstock festival (1969) became its emblem. Second-wave feminism reframed gender roles, while civil rights recast citizenship. Television, pop art, and a booming youth market made culture faster, more visual, and more commercial than ever before.
 
 <!-- -->
 
-カウンターカルチャー—サイケデリックな音楽、共同体的な生活、そして「ターン・オン、チューン・イン、ドロップ・アウト」の呼びかけ—は主流の価値観に異議を唱えました。ビートルズが音楽的・文化的な革命を主導し、ウッドストック・フェスティバル（1969年）はその象徴となります。第二波フェミニズムがジェンダーの役割を捉え直し、公民権が市民権を作り変えました。テレビ、ポップアート、そして活況を呈する若者市場が、文化をかつてないほど速く、視覚的で、商業的なものにしました。
+カウンターカルチャー—サイケデリックな[音楽](/articles/music-1960s/)、共同体的な生活、そして「ターン・オン、チューン・イン、ドロップ・アウト」の呼びかけ—は主流の価値観に異議を唱えました。[ビートルズ](/articles/the-beatles/)が音楽的・文化的な革命を主導し、ウッドストック・フェスティバル（1969年）はその象徴となります。第二波フェミニズムがジェンダーの役割を捉え直し、公民権が市民権を作り変えました。テレビ、ポップアート、そして活況を呈する若者市場が、文化をかつてないほど速く、視覚的で、商業的なものにしました。

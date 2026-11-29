@@ -3,7 +3,6 @@ title: "Japanese Popular Music  日本のポピュラー音楽"
 created: 2026-11-29
 updated: 2026-11-29
 topics: ["music", "japan", "popular-music", "media"]
-draft: true
 ---
 
 Japanese popular music grew from a meeting of imported Western music and older Japanese song, carried by records, radio, television, and later the internet. Meiji-era school songs (*shōka*) taught Western scales; the record industry of the 1910s–30s produced the first *ryūkōka* hits, such as "Kachūsha no Uta" (1914). After 1945 American jazz and boogie-woogie, the singer Misora Hibari, and the broad mainstream called *kayōkyoku* dominated, while *enka* became a separate, nostalgic genre. The 1960s and 70s brought the Group Sounds bands, protest folk, and the singer-songwriters of "new music". In the late 1970s and 80s came city pop, Yellow Magic Orchestra's technopop, and a highly organised idol system. The term "J-pop" spread in the 1990s, when CD sales peaked, and anime songs, Shibuya-kei, and the Vocaloid scene followed. Since the late 2010s streaming has brought this music a large audience abroad, from the city pop revival to YOASOBI.
