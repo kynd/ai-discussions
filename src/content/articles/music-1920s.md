@@ -11,6 +11,15 @@ In the 1920s music became a mass medium. Commercial radio began in 1920, electri
 
 1920年代、音楽はマスメディアになりました。1920年に商業ラジオが始まり、1925年にはマイクを使った電気録音が、それまでのラッパ式の機械録音に取って代わります。《ジャズ・シンガー》（1927年）とともにトーキー映画もやって来ました。レコード会社は、それまで見過ごしていた市場に気づきます。メイミー・スミスの「クレイジー・ブルース」（1920年）は黒人の聴き手に向けた「レイス・レコード」の商売を開き、ラルフ・ピアによるブリストル・セッション（1927年）は、カーター・ファミリーとジミー・ロジャーズを南部の白人の農村の聴き手のために録音しました。ルイ・アームストロングのホット・ファイヴとホット・セヴンの録音（1925〜28年）は、即興するソリストをジャズの中心に据えています。演奏会の音楽では、アルノルト・シェーンベルクが十二音技法を打ち出し、イーゴリ・ストラヴィンスキーは新古典主義へ向かい、クルト・ヴァイルとベルトルト・ブレヒトの《三文オペラ》（1928年）がキャバレーと社会風刺を混ぜ合わせました。日本では1925年にラジオ放送が始まり、ビクターとコロムビアの日本法人が生まれます。「東京行進曲」（1929年）は、映画とレコードと歌をまとめて売るやり方を示しました。カイロではウンム・クルスームが、上海では黎錦暉が、現代のアラブと中国の大衆歌謡の土台を築いています。
 
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>The sales figure for "Tokyo Kōshinkyoku" (about 400,000) is a commonly reported estimate; its lyricist was not confirmed and is left unnamed.</p>
+<p class="ja">「東京行進曲」の売上（約40万枚）はよく引かれる推定値です。作詞者は確認できなかったため、名前を挙げていません。</p>
+<p>The founding dates of the Japanese Victor and Columbia companies are given only approximately (1927–28) because they were not checked against company records.</p>
+<p class="ja">日本ビクターと日本コロムビアの設立年は、社史などで確かめていないため、おおよその年（1927〜28年）で示しています。</p>
+</aside>
+
+
 ---
 
 ## Radio, records, and the Jazz Age

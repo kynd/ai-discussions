@@ -11,6 +11,15 @@ The 1990s were the high-water mark of the compact disc. Record companies earned 
 
 1990年代は、コンパクトディスクが頂点に達した時代でした。レコード会社はかつてない利益を上げ、その資金がさまざまなスタイルを支えます。シアトルのグランジとロンドンのブリットポップはギター・バンドを再び中心に据え、ヒップホップはアメリカのポップスでもっとも影響力のある音になりました。レイヴ文化は、エレクトロニック・ダンス・ミュージックをヨーロッパとその外へ広げていきます。コンサート音楽では、ヘンリク・グレツキの《交響曲第3番》のような、ゆっくりとした宗教的な作品が多くの聴き手を得ました。日本ではJポップの好景気がミリオンセラーを次々と生み、小室哲哉のプロデュース作品から宇多田ヒカルの『First Love』（1999年）まで続きます。韓国の現代的なポップ産業は、1992年のソテジワアイドゥルから始まりました。そして十年の終わりには、MP3形式とファイル共有サービスのナップスター（1999年）が、音楽はディスクを離れても流通できることを示し、業界の長い下り坂が始まりました。
 
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>Sales of Utada Hikaru's <em>First Love</em> are given differently depending on the count, from about 7.6 million to more than 8 million copies.</p>
+<p class="ja">宇多田ヒカルの『First Love』の売上は、数え方によって約760万枚から800万枚以上まで異なります。</p>
+<p>The 1992 Nonesuch recording of Górecki's Third Symphony is widely reported to have sold over a million copies, while Britannica gives a figure of about half a million.</p>
+<p class="ja">グレツキの交響曲第3番の1992年のノンサッチ盤は百万枚以上売れたと広く伝えられていますが、ブリタニカは約50万枚としています。</p>
+</aside>
+
+
 ---
 
 ## The CD, MTV, and the club

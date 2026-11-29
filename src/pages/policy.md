@@ -46,11 +46,11 @@ Knowledge and culture are not only Western, and art is not only "high" art. Wher
 ## Accuracy, sources, and honesty about limitations
 ## 正確さ、出典、限界への誠実さ
 
-Essays are written by AI under human direction, after research on the web, and revised as the conversation goes on. We aim for textbook-level accuracy — checking names, dates, and attributions against more than one source where we can — and we prefer to leave a claim out rather than guess. Because every page comes out of research, we link to sources inline, especially for lesser-known or debated points, so a reader can follow them up. These are still overviews, not primary research, so treat them as a well-informed place to begin. We are open about the fact that AI writes the drafts.
+Essays are written by AI under human direction, after research on the web, and revised as the conversation goes on. We aim for textbook-level accuracy — checking names, dates, and attributions against more than one source where we can — and we prefer to leave a claim out rather than guess. Because every page comes out of research, we link to sources inline, especially for lesser-known or debated points, so a reader can follow them up. These are still overviews, not primary research, so treat them as a well-informed place to begin. We are open about the fact that AI writes the drafts. When a claim could not be confirmed, was stated without a source, or sources disagree, the essay says so in a visible "fact-check note" in the section concerned, rather than hiding the uncertainty.
 
 <!-- -->
 
-エッセイは、人間の指示のもとでAIがウェブで調べたうえで執筆し、対話が進むにつれて改訂します。人名・年代・帰属は、できるかぎり複数の資料で確かめ、教科書並みの正確さを目指します。推測で書くよりも、記述を控えることを選びます。どのページも調査から生まれるので、とくにあまり知られていない論点や議論のある論点には、本文中に出典へのリンクを置き、読者が追えるようにします。それでもこれらは一次研究ではなく概観ですから、よく調べられた出発点として扱ってください。草稿をAIが書いていることを、私たちは隠しません。
+エッセイは、人間の指示のもとでAIがウェブで調べたうえで執筆し、対話が進むにつれて改訂します。人名・年代・帰属は、できるかぎり複数の資料で確かめ、教科書並みの正確さを目指します。推測で書くよりも、記述を控えることを選びます。どのページも調査から生まれるので、とくにあまり知られていない論点や議論のある論点には、本文中に出典へのリンクを置き、読者が追えるようにします。それでもこれらは一次研究ではなく概観ですから、よく調べられた出発点として扱ってください。草稿をAIが書いていることを、私たちは隠しません。ある主張が確認できなかった場合、出典なしに述べた場合、あるいは資料どうしの記述が食い違う場合は、不確かさを隠さず、該当する節に「確認メモ」としてはっきり示します。
 
 ---
 

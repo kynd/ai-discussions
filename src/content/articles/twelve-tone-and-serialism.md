@@ -97,6 +97,12 @@ Japanese composers took up twelve-tone and serial methods soon after the war, wh
 
 日本の作曲家は、西洋の新しい音楽との接触が戦後に再開されると、まもなく十二音技法とセリーの方法を取り入れました。入野義朗は柴田南雄、戸田邦雄とともにシェーンベルクの方法を学び、七つの楽器のための《室内協奏曲》（1951年）は、日本で最初の十二音の作品として[広く知られています](https://snl.no/Yoshir%C3%B4_Irino)。ベルリンで学んだ年長の作曲家、諸井三郎も、晩年にこの方法へ向かいました。その息子[諸井誠](https://en.wikipedia.org/wiki/Makoto_Moroi)は、十二音技法やセリー、偶然性の音楽を日本の聴衆に紹介した中心的な作曲家の一人です。若い武満徹もこうした場から学びましたが、厳格な体系から離れ、響きや沈黙、音色へと向かっています。1960年代になると、日本の作曲家たちもヨーロッパと同じように、セリーの秩序は耳で聴き取れるのかと問い始め、代わりに日本の楽器や美意識に目を向ける人も現れました。この転回は、[1960年代の音楽](/articles/music-1960s/)の流れのなかに位置づけられます。
 
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>Irino Yoshirō's <em>Concerto da camera</em> (1951) is widely credited as the first Japanese twelve-tone work; this "first" was not confirmed against a primary source.</p>
+<p class="ja">入野義朗の《室内協奏曲》（1951年）は日本初の十二音作品として広く知られていますが、この「初」は一次資料では確認していません。</p>
+</aside>
+
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>
 <ul>
@@ -116,6 +122,12 @@ Serialism drew strong criticism, some of it from inside the avant-garde. In 1955
 <!-- -->
 
 セリー音楽は強い批判を受け、その一部は前衛の内側から出ました。1955年、ヤニス・クセナキスは「[セリー音楽の危機](https://kennethwoods.net/blog1/2008/03/01/the-crisis-of-serial-music/)」で、密なセリーの響きは音の塊としてしか聞こえないのだから、作曲家はむしろその統計的な形を制御すればよいと論じ、自らの確率的な音楽へ進みました。ジョン・ケージは偶然性へと向かいます。1958年、『ハイ・フィデリティ』誌に載ったバビットの論文は、編集者によって「[Who Cares if You Listen?](https://www.wikipedia.org/wiki/Who_Cares_if_You_Listen)」（聴いてくれなくてもかまわない？）と題を変えられました。専門家に向けて書く専門家としての作曲家を擁護したこの文章は、現代音楽と聴衆のあいだの溝の象徴になっています。のちには、作曲家で理論家のフレッド・ラーダールが、音列に込められた関係を聴き手は容易には知覚できないと論じました。[1960年代](/articles/music-1960s/)から[1970年代](/articles/music-1970s/)にかけては、[ミニマル・ミュージック](/articles/minimalism-in-music/)や、ジョージ・ロックバーグのような作曲家の調性への回帰が、セリー音楽を中心から押し出します。それでも、その考えは残りました。音列は映画音楽に現れ、ジャズの演奏家もそれを借りています。あらゆる要素を作曲の対象とする発想は、電子音楽と、その後の[音の一世紀](/articles/music-history-1900-2020s/)を方向づけました。
+
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>Fred Lerdahl's argument about whether listeners can perceive a tone row is summarised from general knowledge rather than from his text.</p>
+<p class="ja">音列を聴き手が知覚できるかどうかについてのフレッド・ラーダールの議論は、本人の文章ではなく一般的な知識にもとづいて要約しています。</p>
+</aside>
 
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>

@@ -16,7 +16,9 @@ conversation with the user. Every turn follows this loop:
 
 1. **The user asks a question** on any subject (or gives feedback / disagrees with something said).
 2. **Research it on the web** (WebSearch / WebFetch) before answering. Check names, dates, and
-   attributions against more than one source where possible; note where sources disagree.
+   attributions against more than one source where possible; note where sources disagree. When a claim
+   could not be confirmed, or sources disagree, say so **in the article itself** with a fact-check
+   note (rule 0c).
 3. **Answer the question in the chat** — directly, in plain prose, citing the main sources
    (links). The chat answer is the primary response; don't make the user read the site to get it.
 4. **At the same time, update the site.** For each topic the answer touches:
@@ -76,6 +78,28 @@ After any **large** change to essay content — adding or removing essays, subst
 new sections or decades, or reworking coverage — prepend a dated entry (newest at top) to
 `src/pages/changes.md` with a short **bilingual** (EN + JA) summary. Do **not** log minor or
 stylistic edits (typos, wording, punctuation, formatting).
+
+### 0c. Leave fact-check notes in the article
+
+When a claim in an essay **could not be confirmed** against a source, was **stated from general
+knowledge without a source**, or **sources disagree** (dates, figures, "firsts", attributions), keep
+the hedged wording in the prose **and** add a visible bilingual note in that same section, placed just
+before the section's resources aside:
+
+```html
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>What could not be confirmed, or how the sources differ, and what the text does about it.</p>
+<p class="ja">日本語で同じ内容。</p>
+</aside>
+```
+
+- One aside per section; put several notes as extra `<p>` / `<p class="ja">` pairs. Use `<em>` (not
+  `*…*`) for titles inside the aside, since markdown is not parsed inside HTML.
+- Be specific: name the claim, the competing values or the missing source, and the choice made
+  ("sources give 1958 or 1959; the essay follows the majority").
+- Remove or update the note when the claim is later confirmed or corrected.
+- Research agents must report such items, and the merged essays must carry them as notes.
 
 ### 1. Articles are bilingual (English + Japanese)
 

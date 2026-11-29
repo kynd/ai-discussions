@@ -60,6 +60,12 @@ Led Zeppelin, Pink Floyd (*The Dark Side of the Moon*, 1973) and the progressive
 
 [ミニマリズム](/articles/minimalism-in-music/)は小さな実験から、演奏会用の大作へと育っていきました。スティーヴ・ライヒの《ドラミング》（1970〜71年）と《18人の音楽家のための音楽》（1976年）は、ゆっくり変化するパターンから一時間にも及ぶ音楽を組み立てています。フィリップ・グラスは演出家ロバート・ウィルソンとオペラ《浜辺のアインシュタイン》を作り、1976年7月のアヴィニョン演劇祭で初演しました。エストニアでは、アルヴォ・ペルトが1976年に《アリーナのために》で鐘のような*ティンティナブリ*様式にたどり着きます。モダニズムの複雑さへの同じ疲れに対する、簡素で宗教的な答えでした。パリでは、ジェラール・グリゼーとトリスタン・ミュライユが1973年にアンサンブル「イティネレール」を創設し、のちにユーグ・デュフールが*スペクトル音楽*と呼ぶ流れを始めています。音の倍音を分析し、そこから曲を作る方法です。グリゼーの《パルシエル》（1975年）は、トロンボーンの低い音のスペクトルをオーケストラで組み立て直すところから始まります。1977年にはピエール・ブーレーズの研究所IRCAMがパリに開設され、コンピューターと演奏会場を結びつけました。ヘンリク・グレツキのゆるやかな《交響曲第3番》（1976年）が大ヒットするのは、1990年代になってからです。
 
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>The dates of Pärt's <em>Für Alina</em> (1976), Reich's <em>Music for 18 Musicians</em> (1976), Tomita's <em>Snowflakes Are Dancing</em> (1974) and <em>Star Tanjō!</em> (from 1971) are standard reference dates but were not checked against sources for this essay.</p>
+<p class="ja">ペルトの《アリーナのために》（1976年）、ライヒの《18人の音楽家のための音楽》（1976年）、冨田勲の『月の光』（1974年）、『スター誕生！』（1971年〜）の年は定番の参考情報ですが、このエッセイのためには資料で確かめていません。</p>
+</aside>
+
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>
 <ul>
@@ -78,6 +84,12 @@ Happy End, formed by Hosono Haruomi, Ōtaki Eiichi, Matsumoto Takashi and Suzuki
 <!-- -->
 
 細野晴臣、大瀧詠一、松本隆、鈴木茂によるはっぴいえんどは、1964年の東京オリンピック以前の東京を描いたコンセプト・アルバム『風街ろまん』（1971年）を発表しました。日本語の歌詞にこだわったことで、ロックは英語で歌うべきだとする内田裕也らとのあいだに「日本語ロック論争」が起こります。のちのはっぴいえんどの評価が、この論争に決着をつけたといってよいでしょう。フォークのシンガー・ソングライターは主流へ進出しました。吉田拓郎、そして井上陽水です。陽水の『氷の世界』（1973年）は、日本で初めて百万枚を売ったLPとしてよく挙げられます。荒井（のちの松任谷）由実の『ひこうき雲』（1973年）は、フォークとも歌謡曲とも違う、洗練された自作のポップ、*ニューミュージック*の形を決める一枚になりました。『スター誕生！』（1971年〜）のようなテレビのオーディション番組からは山口百恵らのアイドルが生まれ、70年代後半のチャートはピンク・レディーが席巻しています。冨田勲のシンセサイザー・アルバム『月の光』（1974年）は海外でも注目されました。1978年には細野、坂本龍一、高橋幸宏がイエロー・マジック・オーケストラを結成し、『ソリッド・ステイト・サヴァイヴァー』（1979年）で一躍スターになります。
+
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p><em>Kōri no Sekai</em> is often cited as the first Japanese LP to sell a million copies; this was not confirmed against chart data.</p>
+<p class="ja">『氷の世界』は日本で初めてミリオンセラーとなったLPとよく言われますが、チャートの資料では確認していません。</p>
+</aside>
 
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>

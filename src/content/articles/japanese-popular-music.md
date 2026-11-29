@@ -11,6 +11,13 @@ Japanese popular music grew from a meeting of imported Western music and older J
 
 日本のポピュラー音楽は、輸入された西洋音楽と、それ以前からの日本の歌との出会いから育ち、レコード、ラジオ、テレビ、のちにはインターネットによって広まりました。明治の唱歌は西洋の音階を教え、1910〜30年代のレコード産業は、「カチューシャの唄」（1914年）のような最初期の流行歌のヒットを生みます。1945年以後は、アメリカのジャズやブギウギ、歌手の美空ひばり、そして「歌謡曲」と呼ばれる幅広い主流が中心となり、演歌は郷愁を帯びた独立のジャンルになりました。1960〜70年代にはグループ・サウンズ、反戦フォーク、「ニューミュージック」のシンガー・ソングライターたちが現れます。1970年代末から80年代には、シティ・ポップ、イエロー・マジック・オーケストラのテクノポップ、組織化されたアイドルの仕組みが登場しました。「Jポップ」という言葉が広まったのは、CDの売上が頂点に達した1990年代です。アニメソング、渋谷系、ボーカロイドの場がそれに続きました。2010年代末からは、ストリーミングによって海外にも大きな聴き手ができ、シティ・ポップの再評価からYOASOBIにまで及んでいます。
 
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>"Kachūsha no Uta" is often called the first ryūkōka, but the definition of the genre, and so the claim, is disputed.</p>
+<p class="ja">「カチューシャの唄」は最初の流行歌とよく呼ばれますが、ジャンルの定義そのものに議論があり、この主張にも異論があります。</p>
+</aside>
+
+
 ---
 
 ## Imported sounds and a domestic industry
@@ -79,6 +86,12 @@ Electric guitar bands spread after the Ventures' tours and [the Beatles](/articl
 
 エレキギターのバンドは、ベンチャーズの来日公演や[ビートルズ](/articles/the-beatles/)の1966年の武道館公演のあと、高度成長と若者文化の時代（[1960年代の歴史](/articles/history-1960s/)）のなかで広がりました。こうして生まれた1966〜70年の[グループ・サウンズ](https://messynessychic.com/2014/05/28/the-groovy-imitation-bands-of-1960s-japanese-rock)の流行には、スパイダース、沢田研二が歌ったタイガース、そして「ブルー・シャトウ」で1967年の日本レコード大賞を受けたジャッキー吉川とブルー・コメッツなどがいました。多くのグループは事務所が管理し、職業作家の曲を歌っていましたが、ブームは1970年までに下火になります。別の流れはフォークから来ました。ボブ・ディランやアメリカのフォーク・リバイバルに刺激されて、岡林信康や高田渡といった歌い手が、反戦の歌や日々の暮らしの歌を書きます。ザ・フォーク・クルセダーズのコミカルな「帰って来たヨッパライ」（1967年）は全国的なヒットになりました。細野晴臣や大滝詠一のいたはっぴいえんどは、『風街ろまん』（1971年）で、ロックを日本語で歌えることを示しています。1970年代には、シンガー・ソングライターたちが「ニューミュージック」の名でくくられました。荒井（のちに松任谷）由実のデビュー作『ひこうき雲』（1973年）や、井上陽水の[『氷の世界』](https://en.wikipedia.org/wiki/K%C5%8Dri_no_Sekai)（1973年）がその例で、『氷の世界』は日本で初めて百万枚を売ったアルバムになりました。
 
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>Details about the Folk Crusaders, Happy End and <em>Hikōki-gumo</em> (1973) are stated from general knowledge, and sales figures for the period vary widely between sources.</p>
+<p class="ja">ザ・フォーク・クルセダーズ、はっぴいえんど、『ひこうき雲』（1973年）についての細部は一般的な知識にもとづいており、この時代の売上の数字は資料によって大きく異なります。</p>
+</aside>
+
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>
 <ul>
@@ -115,6 +128,12 @@ The word "J-pop" is usually traced to the Tokyo radio station J-Wave around 1988
 
 「Jポップ」という言葉は、一般に1988年ごろの東京のラジオ局J-WAVEにさかのぼるとされます。洋楽と並べてかけられる日本の音楽を指して使われ、1990年代初めに一般に広まりました。この十年は、日本のレコード産業の商業的な頂点になります。テレビドラマやCMとのタイアップが、B'z、Mr.Children、DREAMS COME TRUE、GLAYのミリオン・セラーのシングルを売り、プロデューサーの小室哲哉はTRF、globe、安室奈美恵にダンス・ポップのヒットを書きました。録音音楽の売上は1998年ごろに頂点に達しています。宇多田ヒカルのデビュー・アルバム『First Love』（1999年）は、国内でそれ以前にも以後にもない枚数を売りました。推計は約750万枚から800万枚以上まで幅があります。渋谷のレコード店のまわりでは、*渋谷系*と呼ばれる小さな場が、1960年代のフランスのポップス、ボサノヴァ、映画音楽、サンプリングを混ぜ合わせていました。ピチカート・ファイヴ、フリッパーズ・ギター（小山田圭吾と小沢健二）、小山田がのちに始めたコーネリアスは、インディーやラウンジ音楽の愛好家を通じて海外にも聴き手を得ています。
 
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>Sales of <em>First Love</em> are given differently depending on the count, from about 7.5 million to more than 8 million.</p>
+<p class="ja">『First Love』の売上は、数え方によって約750万枚から800万枚以上まで異なります。</p>
+</aside>
+
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>
 <ul>
@@ -133,6 +152,12 @@ Theme songs for animated television grew into a genre of their own. The theme of
 <!-- -->
 
 テレビアニメの主題歌は、やがて独自のジャンルに育ちました。『鉄腕アトム』（1963年）の主題歌から、ささきいさおや水木一郎といった専門の歌い手による歌の系譜が始まります。1990年代からは、アニメの主題歌を主流のポップスが担うことが増えました。『新世紀エヴァンゲリオン』の高橋洋子「残酷な天使のテーゼ」（1995年）は、もっとも広く知られた日本の歌の一つになり、『鬼滅の刃』のLiSA「紅蓮華」（2019年）は国内外で大ヒットしています。アニメは海外放送や、のちにはストリーミングを通じてこうした歌を広めたため、日本の外の多くの聴き手は、まずアニメで日本のポップスに出会いました。別の場はソフトウェアから育ちます。2007年8月、クリプトン・フューチャー・メディアは、ヤマハのVOCALOIDエンジンを使い、アニメ風のキャラクターとともに売られる歌声ソフト[初音ミク](https://www.nippon.com/en/japan-topics/g01038/)を発売しました。アマチュアの作り手がニコニコ動画に曲を投稿し、supercellの「メルト」（2007年）などが生まれ、聴き手は動画やカバー、踊りを作ってこたえました。米津玄師をはじめ、のちのスターの何人かはボカロPとして出発しています。
+
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>Yonezu Kenshi's start as a Vocaloid producer is stated from general knowledge and was not checked against a source for this essay.</p>
+<p class="ja">米津玄師がボカロPとして活動を始めたことは一般的な知識にもとづいており、このエッセイのためには資料で確かめていません。</p>
+</aside>
 
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>

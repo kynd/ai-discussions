@@ -97,6 +97,12 @@ Japan's record industry began with foreign capital. The Nippon Phonograph Compan
 
 日本のレコード産業は外国資本から始まりました。日本蓄音器商会は1910年から[ニッポノホン](https://columbia.jp/nipponophone/history.html)の商標でレコードを売り、1930年代にコロムビアの名を採用しています。日本ビクター蓄音器は1927年、アメリカのビクター社の出資で設立され、1928年から国内でレコードのプレスを始めました。戦後には、のちのソニーとなる新興企業の東京通信工業が、1950年に日本初のテープレコーダーを発売します。1979年7月1日、ソニーはウォークマンTPS-L2を発売しました。ヘッドホンで聴く小さなカセットプレーヤーで、移動しながら一人で音楽を聴くことを当たり前にしています。続いてソニーとフィリップスは共同でコンパクト・ディスクを開発し、1982年に発売しました。後のポップスを形づくった楽器の多くも、日本のメーカーが作っています。梯郁太郎が1972年に創業したローランドは、1980年にドラムマシンTR-808を発売しました。当初は売れ行きが悪かったものの、エレクトロやヒップホップの中心的な音になります。スタンフォード大学のジョン・チョウニングからライセンスを受けたFM音源を使うヤマハのDX7（1983年）は、商業的に成功した最初期のデジタル・シンセサイザーです。コルグのM1（1988年）は一台で何でもこなすワークステーションを広め、ティアックのTASCAMポータスタジオ（1979年）は4トラック録音を自宅の部屋に持ち込みました。
 
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>Sources differ on when Yamaha licensed FM synthesis from Stanford (1973 to 1975), and no sales figure for the DX7 is given because none could be confirmed.</p>
+<p class="ja">ヤマハがスタンフォード大学からFM音源の技術のライセンスを受けた時期は資料によって異なり（1973〜75年）、DX7の販売台数も確認できなかったため示していません。</p>
+</aside>
+
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>
 <ul>
@@ -117,6 +123,12 @@ From the late 1970s digital technology spread the studio's powers to more people
 
 1970年代末から、デジタル技術はスタジオの力をより多くの人に広げました。ブロンクスのヒップホップのDJたちは、1970年代初めのクール・ハークを皮切りに、二台のターンテーブルでファンクのレコードのドラム・ブレイクを繰り返しました。フェアライトCMI（1979年）や、のちにロジャー・リンと共同で設計されたアカイのMPC60（1988年）などのサンプラーによって、プロデューサーはどんな音でも録り、楽器として弾けるようになります。サンプリングは法的な問題も生みました。1991年、アメリカの裁判所がラッパーのビズ・マーキーに不利な判決を下したあと、レコード会社はサンプルの使用許諾を日常的に取るようになり、[ヒップホップ](/articles/hip-hop/)の制作のあり方も変わりました。パソコンと録音ソフトによって、2000年代には自宅スタジオがふつうになりました。一方、主にドイツのフラウンホーファー研究所で開発され、1990年代初めに規格化されたMP3は、音声をインターネットで送れるほど小さく圧縮しました。ナップスター（1999年）がファイル共有でそれを広め、アップルのiTunesストア（2003年）が販売し、2008年に始まったスポティファイは、所有ではなく利用権を貸す形をとります。ストリーミングは[音圧戦争](https://www.gearnews.com/loudness-war-studio/)を、少なくとも部分的には終わらせました。再生音量を均一にそろえたため、できるだけ大きく聞こえるよう圧縮したマスターの利点がなくなったからです。
 
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>The history of the MP3 at the Fraunhofer Institute, the 1991 Biz Markie sampling case and the dates of the Fairlight and MPC are stated from general knowledge and were not checked against sources for this essay.</p>
+<p class="ja">フラウンホーファー研究所でのMP3の開発史、1991年のビズ・マーキーのサンプリング訴訟、フェアライトとMPCの年は一般的な知識にもとづいており、このエッセイのためには資料で確かめていません。</p>
+</aside>
+
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>
 <ul>
@@ -135,6 +147,12 @@ Writers have long argued about these changes, and their conclusions differ. Walt
 <!-- -->
 
 こうした変化については、長く議論が続いており、結論もさまざまです。ヴァルター・ベンヤミンの論文[「複製技術時代の芸術作品」](https://csmt.uchicago.edu/glossary2004/aura.htm)（1935年）は、複製によって作品は「アウラ」、つまりある時と場所にただ一つ存在するという性質を失うと論じました。ただしベンヤミンが主に論じたのは映画や絵画で、その考えを音楽に当てはめたのは後の読者たちです。テオドール・アドルノはもっと悲観的で、1938年に、ラジオやレコードは気の散った「退行的」な聴き方を助長すると論じています。ピアニストのグレン・グールドは逆の立場をとりました。1964年に演奏会をやめ、編集された録音のほうが演奏会場よりすぐれた媒体だと主張しています。エヴァン・アイゼンバーグの『レコーディング・エンジェル』（1987年）やマーク・カッツの『キャプチャリング・サウンド』（2004年）は、より具体的な影響を描きました。レコードの片面に収まるよう形づくられた曲、マイクに合わせて歌い方を変えた演奏者、レコードを私的な持ち物として扱う聴き手。録音は、このサイトのほかの歴史ともつながっています。[音楽のミニマリズム](/articles/minimalism-in-music/)はテープ・ループから育った面があり、[ジャズ](/articles/jazz/)は主にレコードを通じて広まりました。[20世紀音楽の概観](/articles/music-history-1900-2020s/)は、こうした媒体の変化を十年ごとに追っています。
+
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>The date and framing of Adorno's 1938 essay on listening are given from general knowledge rather than checked against the text.</p>
+<p class="ja">アドルノの1938年の聴取論の年代と位置づけは、本文で確かめたものではなく、一般的な知識にもとづいています。</p>
+</aside>
 
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>

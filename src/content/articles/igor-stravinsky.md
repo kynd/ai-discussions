@@ -119,6 +119,12 @@ Stravinsky's influence reached far beyond Europe and America. On a tour of Japan
 
 ストラヴィンスキーの影響は、ヨーロッパとアメリカをはるかに越えて広がりました。1959年春の日本訪問のとき、手違いで流されたとされる武満徹の《弦楽のためのレクイエム》（1957年）の録音を聴いて公の場で称え、この賛辞が武満の国際的な活動のきっかけになっています。オリヴィエ・メシアン、アーロン・コープランド、スティーヴ・ライヒ、そして日本の映画音楽の作曲家まで、作風の大きく異なる人々が、そのリズムや、塊を組み合わせて音楽を組み立てる手法から学びました。新古典主義は両大戦間の作曲家たちを方向づけ、晩年のセリー作品はこの方法に新たな威信を与えています。作曲家のあり方そのものも変えました。自作のほとんどを自ら指揮して録音し、クラフトとの共著を出し、蓄音機の時代の公的な人物になります。1971年4月6日にニューヨークで亡くなり、ヴェネツィアの墓地の島サン・ミケーレの、ディアギレフの近くに葬られました。その歩みは[1900年から現在までの音楽](/articles/music-history-1900-2020s/)の一世紀と重なり、ピカソやバレエ・リュスとの仕事を通じて[1900〜2020年の美術史](/articles/art-history-1900-2020/)ともつながっています。
 
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>Sources disagree on whether Stravinsky visited Japan in 1958 or 1959; this essay follows the majority of sources found.</p>
+<p class="ja">ストラヴィンスキーの来日が1958年か1959年かについて資料が分かれており、このエッセイでは見つかった資料の多数に従っています。</p>
+</aside>
+
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>
 <ul>

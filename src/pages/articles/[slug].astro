@@ -161,6 +161,23 @@ const updatedStr = fmtDate(doc.data.updated);
   .prose .resources ul { list-style: none; padding-left: 0; margin: 0 0 0.4rem; }
   .prose .resources li { margin-bottom: 0.4rem; }
   .prose .resources .ja { display: block; }
+  .prose .fact-note {
+    margin: -0.5rem 0 1.25rem;
+    padding: 0.6rem 0.9rem;
+    border: 1px dashed var(--border);
+    border-radius: 4px;
+    font-size: 0.8rem;
+    line-height: 1.55;
+    color: var(--fg-muted);
+  }
+  .prose .fact-note .fact-note-label {
+    margin: 0 0 0.35rem;
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .prose .fact-note p { margin: 0 0 0.3rem; }
+  .prose .fact-note p.ja { margin-bottom: 0; }
   .prose sup { font-size: 0.7em; vertical-align: super; line-height: 0; color: var(--fg-muted); }
 
   /* Footnotes / references */

@@ -6,6 +6,16 @@ intro: A high-level log of substantial changes to the collection's content, and 
 introJa: 内容に対する大きな変更と、そのきっかけとなった問いの記録です。新しいものから順に並べます。誤字や言い回しといった小さな修正は、ここには載せません。
 ---
 
+## 2026-11-29 — Fact-check notes
+
+Prompted by a request to leave notes directly in the articles wherever something could not be confirmed or sources disagree. Essays now carry visible bilingual "fact-check notes" in the section concerned, naming the uncertain claim, the competing values or missing source, and the choice the text makes. Added 39 such notes across 17 essays of the music series (for example on disputed sales figures, contested "firsts", and dates that differ between sources), and made the practice a rule for all future essays.
+
+<!-- -->
+
+確認できなかったことや、資料の記述が食い違うことがあれば、記事のなかに直接メモを残してほしい、という依頼を受けて、該当する節に二言語の「確認メモ」を示すようにしました。不確かな主張、食い違う値や欠けている資料、そして本文がどちらを選んだかを書いています。音楽シリーズの17本のエッセイに39件のメモを加え（売上の数字の食い違い、議論のある「最初」、資料によって異なる年など）、今後のすべてのエッセイに適用する規則にしました。
+
+---
+
 ## 2026-11-29 — Music from 1900 to today
 
 Prompted by a request for a history of music from the twentieth century to today, built like the art essays — one essay per decade plus key figures, movements and concepts — and cross-referenced with the rest of the site. Added 22 essays: an overview ("A Century of Sound"), thirteen decade essays from the 1900s to the 2020s, and essays on Igor Stravinsky, twelve-tone music and serialism, jazz, hip hop, minimalism in music, recording and the studio, Japanese popular music and the Beatles. Each decade essay covers the decade's driving forces, its canonical story in popular and concert music, Japan, scenes beyond Europe, the US and Japan, technology and the industry, and connections to the matching art and history decades. The art and history decade essays, the two 1900–2020 overviews and "Music and Abstraction" now link to the new pages. This is the first of five planned series; economy, science, literature and philosophy follow.

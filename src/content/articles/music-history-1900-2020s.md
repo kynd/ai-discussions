@@ -60,6 +60,12 @@ The most widely heard music of the century grew from African American communitie
 
 この世紀に最も広く聴かれた音楽は、アフリカ系アメリカ人の共同体から育ちました。1900年ごろの南部でブルースやラグタイム、黒人霊歌が生まれ、ニューオーリンズではそれらが最初の[ジャズ](/articles/jazz/)の糧になります。最初のジャズのレコードは、白人のオリジナル・ディキシーランド・ジャス・バンドが1917年に出したものでした。マミー・スミスの「クレイジー・ブルース」（1920年）は、黒人の歌手が黒人の買い手に売れることを示し、ルイ・アームストロングのホット・ファイヴの録音（1925〜28年）は、即興するソリストを音楽の中心に据えました。1930年代にはスウィングのビッグバンドがダンスホールを満たし、1940年代のビバップはジャズを聴くための音楽に変えています。リズム・アンド・ブルースとゴスペルは、チャック・ベリー、リトル・リチャード、エルヴィス・プレスリーらを通じて、[1950年代](/articles/music-1950s/)のロックンロールにつながりました。続いてモータウンとソウルが現れ、[1970年代](/articles/music-1970s/)にはファンクとディスコが広まります。同じころ、ブロンクスのDJたちが[ヒップホップ](/articles/hip-hop/)を生みました。[ビートルズ](/articles/the-beatles/)のようなイギリスのバンドはこうしたレコードから学び、アメリカへ送り返しています。[1980年代](/articles/music-1980s/)から[1990年代](/articles/music-1990s/)にかけて、ヒップホップ、ハウス、テクノは世界的な形式になりました。
 
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>The first jazz record was made on 26 February 1917; its release date differs between sources. Umm Kulthum's radio broadcasts and Koga Masao's role in 1930s kayōkyoku are described from general knowledge.</p>
+<p class="ja">最初のジャズのレコードは1917年2月26日に録音されましたが、発売日は資料によって異なります。ウンム・クルスームのラジオ放送と、1930年代の歌謡曲における古賀政男の役割は、一般的な知識にもとづいて述べています。</p>
+</aside>
+
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>
 <ul>

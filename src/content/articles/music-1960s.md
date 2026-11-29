@@ -60,6 +60,12 @@ In concert music, many younger composers turned away from the strict [serialism]
 
 演奏会用の音楽では、多くの若い作曲家が1950年代の厳格な[セリー主義](/articles/twelve-tone-and-serialism/)から離れながらも、新しい響きへの関心は持ち続けました。クシシュトフ・ペンデレツキの52の弦楽器のための《広島の犠牲者に捧げる哀歌》（1960〜61年、最初の題は《8分37秒》）は、旋律の代わりにトーン・クラスター、グリッサンド、こするような奏法を使っています。ジェルジ・リゲティの《アトモスフェール》（1961年）はオーケストラを、ゆっくり移ろう音の織物に溶かしました。のちにスタンリー・キューブリックが『2001年宇宙の旅』（1968年）で使った曲です。カールハインツ・シュトックハウゼンやルチアーノ・ベリオは他の音楽を引用し、コラージュしました。ベリオの《シンフォニア》（1968〜69年）がその例です。カリフォルニアでは別の答えが現れました。テリー・ライリーの《イン C》（1964年）では、奏者たちが一定の脈動の上で53の短いフレーズを、それぞれのペースで繰り返します。スティーヴ・ライヒのテープ作品《イッツ・ゴナ・レイン》（1965年）は、街頭説教師の声の二つのループが少しずつずれていく作品です。ラ・モンテ・ヤングやフィリップ・グラスとともに、彼らはのちに[音楽のミニマリズム](/articles/minimalism-in-music/)と呼ばれる流れを始めました。
 
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>The date of Penderecki's <em>Threnody</em> is given as 1960 or 1961 in different sources; the length of Caetano Veloso and Gilberto Gil's detention in 1968 also varies between accounts and is left out.</p>
+<p class="ja">ペンデレツキの《広島の犠牲者に捧げる哀歌》の年は資料によって1960年とも1961年ともされます。1968年のカエターノ・ヴェローゾとジルベルト・ジルの拘束期間も記述によって異なるため、書いていません。</p>
+</aside>
+
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>
 <ul>
@@ -78,6 +84,12 @@ Sakamoto Kyū's "Ue o Muite Arukō" (1961) reached number one in the United Stat
 <!-- -->
 
 坂本九の「上を向いて歩こう」（1961年）は、1963年に「スキヤキ」の題でアメリカのチャート1位になりました。海外で日本の歌がヒットするのは、まれなことでした。国内では、1960年代前半のエレキ・ブームと、1966年のビートルズ武道館公演が*グループ・サウンズ*の流行を後押しします。スパイダース、1967年に「ブルー・シャトウ」で日本レコード大賞を受けたジャッキー吉川とブルー・コメッツ、沢田研二が歌ったザ・タイガースなどです。長髪のために学校や放送局から敬遠されたバンドもあり、ブームは1970年ごろに下火になりました。並行して、とくに関西で学生たちのフォーク運動が育っています。ザ・フォーク・クルセダーズのコミカルな「帰って来たヨッパライ」（1967年）は百万枚を超えて売れました。その一方で、のちに*演歌*と呼ばれる歌謡曲の様式が名前とイメージを得ていき、美空ひばりがその第一人者となります。芸術音楽では、琵琶と尺八とオーケストラのための武満徹《ノヴェンバー・ステップス》（1967年）が、ニューヨーク・フィルハーモニックの委嘱で書かれました。
+
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>Sales figures for the Folk Crusaders' "Kaette Kita Yopparai" differ widely (about 1.25 million to 2.8 million), so the essay says only "over a million".</p>
+<p class="ja">ザ・フォーク・クルセダーズの「帰って来たヨッパライ」の売上は資料によって大きく異なる（約125万枚から280万枚）ため、「百万枚以上」とだけ書いています。</p>
+</aside>
 
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>

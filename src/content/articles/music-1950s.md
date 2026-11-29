@@ -22,6 +22,12 @@ Postwar prosperity in the United States gave teenagers their own money, and the 
 
 戦後アメリカの豊かさは十代の若者に自分のお金を持たせ、音楽産業は彼らに売ることを覚えました。45回転シングルは安く、ほとんど割れません。持ち運べるレコードプレーヤーがあれば、若者は自分の部屋で聴けました。家族の夜をラジオに代わってテレビが占めるようになると、ラジオ局はレコードをかけるようになります。クリーヴランドのアラン・フリードのようなディスクジョッキーは、「ロックンロール」という言葉を広め、白人の聴き手にも黒人の聴き手にもリズム・アンド・ブルースを届けました。メンフィスのサン、シカゴのチェス、ニューヨークのアトランティックといった独立系の小さなレーベルは、大手が見向きもしない歌い手を録音しています。リージェンシーTR-1（1954年）に始まり、まもなくソニーの機種も続いたポケット型トランジスタ・ラジオは、音楽を家の外に連れ出しました。テレビはスターを目に見えるものにもします。1956〜57年のエルヴィス・プレスリーの『エド・サリヴァン・ショー』出演は、膨大な視聴者を集めました。同じ年月、人種隔離は公然と問われるようになり、誰の曲が放送され、カバー曲で誰がもうけるかにも、人種の壁が影を落としていました。
 
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>The Regency TR-1 transistor radio (1954) and the story that Pollock painted to jazz records are stated from general knowledge; the latter is often told but hard to document.</p>
+<p class="ja">リージェンシーTR-1トランジスタ・ラジオ（1954年）と、ポロックがジャズのレコードをかけながら描いたという話は、一般的な知識にもとづいています。後者はよく語られますが、裏づけは難しい話です。</p>
+</aside>
+
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>
 <ul>
@@ -77,6 +83,12 @@ Misora Hibari became the leading singer of the decade, moving between film, jazz
 <!-- -->
 
 美空ひばりは、映画、ジャズの香りのする歌、そしてのちに演歌と呼ばれる新しい型のあいだを行き来しながら、この十年を代表する歌手になりました。1951年にラジオで始まったNHKの『紅白歌合戦』は、国民的な年中行事になります。江利チエミや雪村いづみらは、アメリカのヒット曲を日本語で録音しました。1958年2月、東京で開かれた第一回の日劇ウエスタン・カーニバルがロカビリー・ブームに火をつけ、山下敬二郎、平尾昌晃、ミッキー・カーチスが、歓声をあげる十代の前で歌いました。前衛音楽も同じ年月に育っています。詩人で批評家の瀧口修造の導きで1951年に結成された実験工房は、武満徹や湯浅譲二らの作曲家と美術家を集め、複数のメディアを組み合わせた公演を行いました。武満の《弦楽のためのレクイエム》（1957年）は、十年の終わりに来日したストラヴィンスキーが耳にして賞賛したことで、国際的な注目を集めます。黛敏郎は、日本初のミュジック・コンクレートとよく呼ばれる《X・Y・Z》（1953年）をつくり、《涅槃交響曲》（1958年）では梵鐘の倍音から和声を組み立てました。伊福部昭の《ゴジラ》（1954年）と早坂文雄の《七人の侍》（1954年）の音楽も、同じ映画の黄金期に属しています。
+
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>Sources disagree on whether Stravinsky's visit to Japan, when he praised Takemitsu's <em>Requiem</em>, took place in 1958 or 1959.</p>
+<p class="ja">ストラヴィンスキーが武満徹の《弦楽のためのレクイエム》を称賛した来日が1958年か1959年かについて、資料が分かれています。</p>
+</aside>
 
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>

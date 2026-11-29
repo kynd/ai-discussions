@@ -11,6 +11,15 @@ The 1910s were the decade when musical modernism reached the headlines and Ameri
 
 1910年代は、音楽のモダニズムが新聞の見出しになり、アメリカの土地に根ざした音楽がレコードになった十年です。パリではイーゴリ・ストラヴィンスキーのバレエ《春の祭典》（1913年）が、演奏会の歴史でも指折りの有名な騒ぎを起こしました。ウィーンではアルノルト・シェーンベルクの《月に憑かれたピエロ》（1912年）が無調の書法に新しい水準を示し、イタリア未来派のルイジ・ルッソロは「騒音芸術」を唱えています（1913年）。アメリカでは、アーヴィング・バーリンの「アレキサンダーズ・ラグタイム・バンド」（1911年）やW・C・ハンディの「セントルイス・ブルース」（1914年）が楽譜を通して広まり、1917年にはオリジナル・ディキシーランド・ジャス・バンドが最初のジャズ・レコードを吹き込みました。第一次世界大戦は国際的な音楽界を分断し、アメリカの楽団をヨーロッパへ送り出します。日本では「カチューシャの唄」（1914年）がしばしば最初の近代的な流行歌とされ、浅草オペラがオペレッタを大衆に届け、山田耕筰が日本人初の交響曲を書きました。ブエノスアイレスとリオデジャネイロでは、歌うタンゴと録音されたサンバが、数か月のうちに相次いで登場しています。
 
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>The 1917 Original Dixieland Jass Band record is often called a million-seller; Victor's production records suggest about 250,000 copies were pressed. Release dates also differ between sources.</p>
+<p class="ja">1917年のオリジナル・ディキシーランド・ジャス・バンドのレコードはミリオンセラーとよく言われますが、ビクターの製造記録からは約25万枚のプレスがうかがえます。発売日も資料によって異なります。</p>
+<p>Sales of "Kachūsha no Uta" are reported at over 20,000 copies, but figures vary; sources also disagree about the lyricist, and this essay follows the attribution to Shimamura Hōgetsu and Sōma Gyofū.</p>
+<p class="ja">「カチューシャの唄」の売上は2万枚以上と伝えられますが、数字には幅があります。作詞者についても資料が分かれており、このエッセイでは島村抱月と相馬御風としています。</p>
+</aside>
+
+
 ---
 
 ## War, migration, and the shock of the new
@@ -58,6 +67,12 @@ Modern Japanese popular song grew out of the theatre. In March 1914 the Geijutsu
 
 日本の近代の流行歌は、芝居から生まれました。1914年3月、芸術座がトルストイの『復活』を上演し、女優の松井須磨子が「カチューシャの唄」を歌います。作曲は中山晋平、五音音階による旋律で、詞は島村抱月と相馬御風です。レコードは二万枚以上売れたと伝えられ、多くの歴史家がこれを日本の近代的な流行歌、つまり流行歌（りゅうこうか）の最初の一曲とみなしています。1917年ごろから1923年の関東大震災までは、浅草オペラが大勢の観客を集めました。東京・浅草の安い劇場で、《カルメン》などのオペラやオペレッタを翻訳し、自由に翻案して上演するもので、テノールの田谷力三はそのスターの一人です。宝塚少女歌劇も1914年に初公演を行いました。演奏会の音楽では、1910年から1913年までベルリンで学んだ山田耕筰が、交響曲ヘ長調《かちどきと平和》（1912年）を書いています。日本人作曲家による最初の四楽章の交響曲とされることが多く、1919年にはカーネギー・ホールで自作を指揮しました。1918年には児童雑誌『赤い鳥』が創刊され、文学的な子どもの歌、童謡の運動が始まっています。
 
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>The founding of <em>Akai Tori</em> (1918) and Sayed Darwish's association with the 1919 revolution are stated from general reference knowledge and were not checked against a source for this essay.</p>
+<p class="ja">『赤い鳥』の創刊（1918年）と、サイイド・ダルウィーシュと1919年革命との結びつきは、一般的な参考知識にもとづいており、このエッセイのためには資料で確かめていません。</p>
+</aside>
+
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>
 <ul>
@@ -77,6 +92,12 @@ Outside Europe and the United States, urban popular genres took recorded form in
 <!-- -->
 
 ヨーロッパとアメリカの外でも、都市の大衆音楽がこの十年にレコードの形をとりました。ブエノスアイレスでは、それまでおもに器楽の踊りの音楽だったタンゴが歌になります。カルロス・ガルデルは1917年4月9日にパスクアル・コントゥルシ作詞の「わが悲しみの夜（ミ・ノチェ・トリステ）」を録音し、この曲がふつう「タンゴ・カンシオン（歌うタンゴ）」の出発点とされます。ただし旋律の作曲者については異説があります。リオデジャネイロでは、ドンガが1916年11月に「ペロ・テレフォーニ（電話で）」を国立図書館に登録し、オデオン・レーベルによるその録音が最初のサンバ・レコードとよく言われます。もっとも、カルロス・サンドローニら音楽学者は、それ以前にもサンバと銘打った録音があったことを指摘しており、作者の権利を主張した音楽家も何人かいました。エジプトでは作曲家サイイド・ダルウィーシュが日常の言葉や街の音を音楽劇に取り込み、その歌は1919年の民族主義革命と結びつけて記憶されるようになります。インドや中国でもレコードと蓄音機が都市に広まりましたが、土地の音楽の大半はまだ生の演奏のなかにありました。
+
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>"Pelo Telefone" is commonly called the first recorded samba, but both that label and the song's authorship are disputed; the composer of "Mi noche triste" is also given differently in some sources.</p>
+<p class="ja">「ペロ・テレフォーネ」は最初に録音されたサンバとされることが多いものの、その位置づけも作者も議論があります。「ミ・ノーチェ・トリステ」の作曲者も資料によって異なります。</p>
+</aside>
 
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>

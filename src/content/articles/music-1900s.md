@@ -11,6 +11,13 @@ In the 1900s music began to exist as an object that could be bought, carried, an
 
 1900年代、音楽は買って持ち運び、何度でも再生できる「もの」として存在しはじめました。平円盤の蓄音機や円筒式のフォノグラフが中流家庭に入り、オペラのテノール歌手エンリコ・カルーソーは最初の大きな録音スターになります。グラモフォン社の技師たちはカルカッタや東京へ出向き、現地の市場に向けて現地の音楽家を録音しました。演奏会の世界では、クロード・ドビュッシー、リヒャルト・シュトラウス、グスタフ・マーラー、アルノルト・シェーンベルクが十九世紀の和声の言葉を限界まで押し広げ、1909年にはシェーンベルクが長調・短調の体系を離れています。ポピュラー音楽はまだおもに楽譜として売られており、アメリカのラグタイムやニューヨークのティン・パン・アレーの歌は、紙とピアノロールに乗って広まりました。日本では国が定めた唱歌が、西洋風の旋律を一つの世代の共通のレパートリーにし、瀧廉太郎が「荒城の月」（1901年）を書いています。
 
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>Caruso's "Vesti la giubba" is often called the first record to sell a million copies; early sales figures are hard to check, and this claim was not confirmed against a primary source.</p>
+<p class="ja">カルーソーの「衣装をつけろ」を最初のミリオンセラーとする説はよく見られますが、初期のレコードの売上は確かめにくく、一次資料では確認できていません。</p>
+</aside>
+
+
 ---
 
 ## Machines, markets, and the late-Romantic inheritance
@@ -39,6 +46,12 @@ Debussy's opera *Pelléas et Mélisande* (1902) and his orchestral *La Mer* (190
 <!-- -->
 
 ドビュッシーのオペラ《ペレアスとメリザンド》（1902年）と管弦楽曲《海》（1905年）は、前へ前へと進むドイツ和声の推進力を、色彩として味わう和音や、全音音階・五音音階、移ろう響きの層に置き換えました。モーリス・ラヴェルは、これに近いけれども輪郭のくっきりした書き方をしています。シュトラウスはオペラ《サロメ》（1905年）と、さらに不協和な《エレクトラ》（1909年）で聴衆を驚かせました。マーラーは崇高なものと卑俗なものを混ぜ合わせた巨大な交響曲を書き、十年の終わりには、唐詩のドイツ語訳による《大地の歌》（1908〜09年）を残します。ウィーンのシェーンベルクは、濃厚な《浄められた夜》（1899年）から、終楽章で主調を手放す弦楽四重奏曲第2番（1908年）へ進み、さらに《三つのピアノ曲》作品11（1909年）に至りました。これがしばしば最初の完全な無調作品とされます。弟子のアルバン・ベルクとアントン・ヴェーベルンもあとに続きました。一方、ジャン・シベリウス、エドワード・エルガー、ジャコモ・プッチーニ（《蝶々夫人》1904年）、アメリカのチャールズ・アイヴズ（《答えのない質問》1906年）は、ほかの道を開いたままにしています。
+
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>Schoenberg's Op. 11 is often called the first fully atonal work; scholars disagree about which piece deserves that label.</p>
+<p class="ja">シェーンベルクの作品11は最初の完全な無調作品とよく呼ばれますが、どの作品をそう呼ぶべきかについては研究者のあいだで意見が分かれています。</p>
+</aside>
 
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>
@@ -78,6 +91,14 @@ The talking-machine companies made the first commercial recordings of music in m
 <!-- -->
 
 アジアや中東の多くの地域で、音楽の最初の商業録音を行ったのは蓄音機会社でした。1902年11月、ガイスバーグはカルカッタで歌手・舞踊家のガウハル・ジャーンを録音します。ラーガ・ジョーギヤーによる彼女のカヤールは、インドで行われた最初の商業録音とよく言われ、ジャーンはその後、十を超える言語で600曲以上を吹き込みました。78回転盤の片面は三分ほどしかないため、ヒンドゥスターニー音楽の奏者は、ふだん一時間かける演奏を短く縮めました。この制約は、聴き手が音楽に期待するものの形まで変えていきます。同じような録音はカイロ、イスタンブール、上海、東南アジアでも行われ、多くの場合は現地の代理人が演奏家を選びました。同じころ、1901年にラホールで音楽学校を開いたヴィシュヌ・ディガンバル・パルスカルのような改革者は、インドの古典音楽を宮廷や芸妓のサロンから公的な教育の場へ移そうとしています。ハンガリーやルーマニアでは、バルトークが同じ技術を売るためではなく研究のために使い、蝋管に民謡を録音していました。
+
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>Gauhar Jaan's 1902 sessions are often described as India's first commercial recordings, but some sources note that Fred Gaisberg recorded other performers in Calcutta first.</p>
+<p class="ja">ガウハル・ジャーンの1902年の録音はインド初の商業録音とよく言われますが、ガイスバーグがそれより先にカルカッタでほかの演奏家を録音していたとする資料もあります。</p>
+<p>The founding year of Paluskar's music school (1901) and the date of <em>Tetsudō shōka</em> (1900) are standard reference dates but were not checked against a source for this essay.</p>
+<p class="ja">パルスカルの音楽学校の創設年（1901年）と《鉄道唱歌》の年（1900年）は定番の参考情報ですが、このエッセイのためには資料で確かめていません。</p>
+</aside>
 
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>

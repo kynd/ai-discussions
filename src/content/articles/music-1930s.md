@@ -22,6 +22,12 @@ The crash of 1929 hit records hard: a disc cost money every time, while a radio,
 
 1929年の恐慌はレコードを直撃しました。円盤は一枚ごとにお金がかかりますが、ラジオは一度買えばただで鳴ります。アメリカのNBCやCBSといったネットワークは、ホテルのボールルームからダンスバンドの演奏を全国へ生中継しました。レコードがあまり売れなくても、バンドは有名になれました。売上の回復はゆっくりで、それを支えたのは、1枚35セントで売ったアメリカ・デッカ（1934年設立）のような廉価レーベルと、1933年の禁酒法廃止のあと酒場に置かれたジュークボックスでした。十年の初めに広まったトーキー映画は、作詞作曲家や編曲者を撮影所の社員に変えています。各国の政府も、この届く力に目をつけました。ヨーゼフ・ゲッベルスは1933年から安価な「国民受信機」を普及させ、ドイツ人が国営放送を聞けるようにしました。ソ連共産党は1932年に芸術家の独立団体を解散させ、作曲家を一つの同盟にまとめています。音楽は大衆メディアになると同時に政治の問題にもなり、この二つが十年の残りを形づくりました。
 
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>Decca's 35-cent records and Ifukube Akira's 1935 Tcherepnin prize are stated from general knowledge and were not checked against a source for this essay.</p>
+<p class="ja">デッカの35セント盤と、伊福部昭の1935年のチェレプニン賞受賞は一般的な知識にもとづいており、このエッセイのためには資料で確かめていません。</p>
+</aside>
+
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>
 <ul>
@@ -96,6 +102,12 @@ Radio and sound film made national stars far beyond Europe and North America. In
 <!-- -->
 
 ラジオとトーキー映画は、ヨーロッパや北米の外でも国民的スターを生みました。エジプトでは、ウンム・クルスームが1934年の国営ラジオ開局で歌い、まもなく毎月第一木曜日に定期の演奏会を開くようになります。何十年も続いたこのシリーズは、アラブ世界の各地で聴かれました。同時代のライバル、ムハンマド・アブデル・ワハーブは音楽映画をつくっています。上海では映画会社とレコード会社が、中国の旋律にジャズバンドの編曲を合わせた「時代曲」を送り出しました。周璇は映画《街角の天使》（1937年）で〈天涯歌女〉を歌い、映画のために書かれた聶耳の〈義勇軍行進曲〉（1935年）は、のちに中華人民共和国の国歌になります。アルゼンチン・タンゴの声だったカルロス・ガルデルは、パリやニューヨークで映画に出たあと、1935年に飛行機事故で亡くなりました。ドン・アスピアスの〈南京豆売り〉（1930年）の録音は、アメリカでキューバ音楽の流行に火をつけています。インド初のトーキー《アーラム・アーラー》（1931年）は歌にあふれ、以後、歌はインド映画に欠かせないものになりました。
+
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>Sources differ on whether Umm Kulthum's regular Thursday concerts were broadcast live from 1934 or only from the late 1930s.</p>
+<p class="ja">ウンム・クルスームの定例の木曜コンサートが1934年から生中継されたのか、1930年代後半からなのかは、資料によって異なります。</p>
+</aside>
 
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>

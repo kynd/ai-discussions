@@ -11,6 +11,13 @@ The Second World War turned music into a tool of morale and propaganda and scatt
 
 第二次世界大戦は、音楽を士気と宣伝の道具に変え、ヨーロッパの作曲家たちを世界中に散らばらせました。オリヴィエ・メシアンは捕虜収容所で《世の終わりのための四重奏曲》（1941年）を書き、ベーラ・バルトークはアメリカでの亡命中に《管弦楽のための協奏曲》（1943年）を作曲しています。ショスタコーヴィチの交響曲第7番《レニングラード》（1941年）は、ソ連の抵抗の象徴になりました。アメリカではビッグバンドに代わってフランク・シナトラのような人気歌手が前に出て、ニューヨークの若い黒人音楽家たちはビバップを生み出し、ジャンプ・ブルースは「リズム・アンド・ブルース」と呼ばれるようになります。戦後、ソ連は1948年の決定でふたたび「形式主義」を断罪し、パリではピエール・シェフェールがミュジック・コンクレートを始めました。日本ではジャズが敵性音楽として禁じられ、占領とともに戻ってきます。〈リンゴの唄〉、笠置シヅ子のブギウギ、子役スターの美空ひばりが、戦後の空気をかたちにしました。磁気テープ、LP（1948年）、45回転シングル（1949年）は、音楽のつくり方と売り方を変えています。
 
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>The wartime directive restricting British and American records in Japan, and its lists of banned recordings, could not be located; the essay describes the policy only in general terms.</p>
+<p class="ja">戦時中の日本で英米のレコードを制限した通達とその禁止リストは見つけられなかったため、このエッセイでは方針を一般的な言葉でしか述べていません。</p>
+</aside>
+
+
 ---
 
 ## War, exile, and the strike that ended the big bands
@@ -59,6 +66,12 @@ Some of the decade's best-known concert works came out of the war itself. Messia
 <!-- -->
 
 この十年の名高い芸術音楽のなかには、戦争そのものから生まれた作品があります。メシアンは第8A捕虜収容所で手に入る楽器のために《世の終わりのための四重奏曲》を書き、1941年1月、そこで捕虜たちを前に初演しました。ショスタコーヴィチの交響曲第7番は1942年8月に包囲下のレニングラードで演奏され、楽譜はマイクロフィルムで国外へ運ばれて西側でも演奏されています。病と貧困に苦しんでいたニューヨークのバルトークは、セルゲイ・クーセヴィツキーの委嘱で《管弦楽のための協奏曲》（1943年）を書き、1945年に亡くなりました。コープランドの《市井の人々のためのファンファーレ》（1942年）と《アパラチアの春》（1944年）は、アメリカに公共の音楽の声を与えます。ベンジャミン・ブリテンのオペラ《ピーター・グライムズ》（1945年）はイギリスにとって同じ役目を担い、リヒャルト・シュトラウスの《メタモルフォーゼン》（1945年）は破壊されたドイツを悼みました。シェーンベルクの《ワルシャワの生き残り》（1947年）は、ホロコーストの証言に曲をつけています。1948年2月、ソ連共産党中央委員会は、ヴァーノ・ムラデリのオペラ《偉大な友情》をきっかけに、ショスタコーヴィチ、プロコフィエフ、ハチャトゥリアンらを形式主義者として断罪しました。西側では、1946年に始まったダルムシュタットの夏期講習が、若いモダニストたちの集まる場になります。
+
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>Sources give the Soviet Central Committee's 1948 decree on music as 10 or 20 February, so the essay gives only the month.</p>
+<p class="ja">1948年のソ連共産党中央委員会の音楽に関する決定の日付は、資料によって2月10日とも20日ともされるため、月だけを示しています。</p>
+</aside>
 
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>

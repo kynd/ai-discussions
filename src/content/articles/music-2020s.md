@@ -11,6 +11,13 @@ The 2020s are still under way, so this essay covers only the years from 2020 to 
 
 2020年代はまだ続いています。ですからこのエッセイが扱うのは2020年から2026年終わりまでの数年だけで、全体像は今後変わるかもしれません。この十年は新型コロナウイルスのパンデミックとともに始まりました。コンサートホールやクラブが閉ざされ、音楽家はライブ配信や、ゲームのなかの仮想コンサートへ向かいます。ストリーミングは商売の中心として定着し、世界の録音音楽の収入の7割近くを占めるようになりました。TikTokの短い動画はヒットへのおもな道筋となり、アメリカではアナログ・レコードがCDを上回って売れています。英語圏の外の音楽も頂点に届きました。BTSの「Dynamite」（2020年）はアメリカのチャートで1位になり、YOASOBIの「アイドル」（2023年）は日本語の曲として初めて、ビルボードのアメリカを除く世界チャートで首位に立ちます。そして2026年には、バッド・バニーのスペイン語のアルバム『デビ・ティラール・マス・フォトス』がグラミー賞の最優秀アルバムを受けました。もっとも大きな新しい問いは人工知能です。曲をまるごと生成できるソフトウェアは、メジャー・レーベルによる訴訟を招き、2025年には最初のライセンス契約による和解に至りました。
 
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>The first Grammy for video-game scores (2023), the success of <em>KPop Demon Hunters</em>' "Golden" (2025) and the Eras Tour's gross of over $2 billion are recent facts stated from general reporting and not checked against primary sources.</p>
+<p class="ja">ビデオゲーム音楽への初のグラミー賞（2023年）、『KPop Demon Hunters』の「Golden」のヒット（2025年）、エラス・ツアーの興行収入が20億ドルを超えたことは、一般的な報道にもとづく最近の事実で、一次資料では確かめていません。</p>
+</aside>
+
+
 ---
 
 ## Lockdown, the short clip, and the generated song
@@ -116,6 +123,12 @@ When concerts stopped in 2020, musicians moved online. On 24 April 2020, Travis 
 <!-- -->
 
 2020年にコンサートが止まると、音楽家たちはネットへ移りました。2020年4月24日、トラヴィス・スコットがゲーム『フォートナイト』のなかで行った仮想コンサート「アストロノミカル」には、1230万人を超えるプレイヤーが同時に参加します。BTSのようなKポップの音楽家は、有料のライブ配信のチケットを売りました。ライブの商売は2022年に戻り、ほどなく記録を塗り替えていきます。ストリーミングは業界の土台として定着しました。IFPIによれば、2025年には世界の録音音楽の収入の69.6パーセントを占め、有料の定額制のアカウントは8億3700万に達しています。物理的な形式も消えませんでした。アメリカレコード協会によれば、2022年、アメリカではアナログ・レコードの販売枚数が1987年以来初めてCDを上回っています。生成AIは、この十年でもっとも争われる技術になりました。2023年4月には、匿名の作り手がAIでドレイクとザ・ウィークエンドの声をまねた曲「ハート・オン・マイ・スリーヴ」がネットで広まり、ユニバーサル・ミュージック・グループの要請で削除されます。2024年、メジャー・レーベルはAI音楽の企業SunoとUdioを著作権侵害で訴えました。2025年の終わりには、ユニバーサルとワーナーがUdioと、ワーナーがSunoと、ライセンスを受けたAIモデルを約束する条件で和解します。訴訟のほかの部分は続いていると報じられました。
+
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>Only the 2025 settlements between record labels and AI music companies were confirmed; other lawsuits were reported as continuing at the time of writing, and the situation may have changed.</p>
+<p class="ja">レコード会社とAI音楽企業の2025年の和解だけが確認できました。ほかの訴訟は執筆時点で継続中と伝えられていましたが、状況は変わっているかもしれません。</p>
+</aside>
 
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>

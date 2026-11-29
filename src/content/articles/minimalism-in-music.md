@@ -97,6 +97,12 @@ The word "minimalism" was borrowed from art criticism. In the mid-1960s critics 
 
 「ミニマリズム」という言葉は、美術批評から借りたものです。1960年代半ば、批評家はドナルド・ジャッド、カール・アンドレ、ダン・フレイヴィン、ロバート・モリス、ソル・ルウィットの彫刻にこの語を使いました。工業素材、単純な単位、反復、そして隠れた意味のなさ。音楽に「ミニマリズム」を当てはめたのは、イギリスの作曲家で批評家のマイケル・ナイマンが1968年に書いた批評が最初とされます。二つの芸術が分かち合ったのは名前だけではありません。ライヒは論考「漸進的プロセスとしての音楽」（1968年）で、プロセスそのものが聴こえることを望むと書きました。作品はそこにあるもの以外の何物でもない、というジャッドの考えに近い発想です。作曲家と美術家はロフトを分け合い、画廊で演奏し、互いの作品を集めました。ライヒとグラスはルウィットやセラの友人で、ヤングのシアター・オブ・エターナル・ミュージックはフルクサスと近い関係にありました。とはいえ、違いも見逃せません。ミニマルの彫刻が目指したのは静止と、文字どおりの物の現前でした。ミニマル・ミュージックが扱うのは時間と変化で、聴き手に及ぼす作用—陶酔、没入、ときには高揚—は、批評家が彫刻に見た冷めた距離からはほど遠いものです。そのつながりは[視覚芸術における抽象](/articles/abstraction-in-visual-art/)や[音楽と抽象](/articles/music-and-abstraction/)でもたどれます。
 
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>Michael Nyman's 1968 review is usually credited as the first use of "minimalism" for music; this, and Philip Glass's work as Richard Serra's assistant, are stated from general knowledge.</p>
+<p class="ja">マイケル・ナイマンの1968年の批評が音楽に「ミニマリズム」という言葉を使った最初の例とされるのが通例です。この点と、フィリップ・グラスがリチャード・セラの助手をしていたことは、一般的な知識にもとづいています。</p>
+</aside>
+
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>
 <ul>
@@ -153,6 +159,12 @@ Minimalism is the twentieth-century art-music style that has travelled furthest 
 <!-- -->
 
 ミニマル・ミュージックは、20世紀の芸術音楽のなかで、大衆文化の奥深くまで最も遠く届いた様式です。1960年代には、ジョン・ケイルとヴェルヴェット・アンダーグラウンドを通じて、ヤングのドローンがロックに入りました。1970年代には、ブライアン・イーノやデヴィッド・ボウイ、ノイ！のようなクラウトロックのバンドが、一定の拍と反復する音型を取り入れています。1980年代からシーケンサーとサンプラーで組まれたハウスやテクノのループは、ミニマルのプロセスとよく似ており、ライヒを祖先として挙げるプロデューサーは少なくありません。ジ・オーブの《リトル・フラッフィ・クラウズ》（1990年）はライヒの《エレクトリック・カウンターポイント》（1987年）をサンプリングし、レディオヘッドのジョニー・グリーンウッドは同じ曲を演奏し、録音もしています。グラス、マイケル・ナイマン、マックス・リヒター、ハンス・ジマーらの映画音楽は、反復しながらゆっくり高まる響きを映画の定番の音にしています。ジョン・アダムズのような「ポスト・ミニマル」の作曲家は、オペラ《中国のニクソン》（1987年）でミニマルの拍を伝統的なドラマと結びつけ、この様式をオペラハウスとオーケストラへ連れ戻しました。続きは、テープとループがフェイズを可能にした[録音とスタジオ](/articles/recording-and-the-studio/)の歴史、[1970年代の音楽](/articles/music-1970s/)と[1980年代の音楽](/articles/music-1980s/)、そして[ジャズ](/articles/jazz/)や[ヒップホップ](/articles/hip-hop/)における反復の役割へとつながっています。
+
+<aside class="fact-note">
+<p class="fact-note-label">Fact-check note · 確認メモ</p>
+<p>The Orb's sampling of Reich's <em>Electric Counterpoint</em> and Jonny Greenwood's performances of the piece are stated from general knowledge and were not checked against sources for this essay.</p>
+<p class="ja">オーブがライヒの《エレクトリック・カウンターポイント》をサンプリングしたことと、ジョニー・グリーンウッドがこの曲を演奏したことは一般的な知識にもとづいており、このエッセイのためには資料で確かめていません。</p>
+</aside>
 
 <aside class="resources">
 <p class="resources-label">Further resources · 関連資料</p>
